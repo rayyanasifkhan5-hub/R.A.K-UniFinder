@@ -1,0 +1,140 @@
+<html>
+<head>
+    <title>NUTECH Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+<div class="nav-space"></div>
+<div class="details-container">
+
+    <h1>NUTECH</h1>
+    <button class="fav-btn" 
+        data-name="NUTECH University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+    <!-- LOCATION -->
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Islamabad / Rawalpindi</p>
+    </div>
+
+    <!-- SESSIONS -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+        <p>✔ Fall Semester</p>
+        <p>✔ Spring Semester</p>
+    </div>
+
+    <!-- ACCEPTED TESTS -->
+    <div class="detail-box">
+        <h3>🧪 Accepted Entry Tests</h3>
+        <p>✔ NTS NAT</p>
+        <p>✔ ECAT</p>
+        <p>✔ ETEA</p>
+        <p>✔ HAT</p>
+        <p>✔ SAT (limited seats)</p>
+    </div>
+
+    <!-- FEES -->
+    <div class="detail-box">
+        <h3>💰 Fee Structure</h3>
+
+        <table class="fastfee">
+            <tr><th>Program</th><th>Field</th><th>Semester Fee</th></tr>
+
+            <tr>
+                <td>Engineering</td>
+                <td>Electrical, Mechanical, Civil</td>
+                <td>120k – 180k</td>
+            </tr>
+
+            <tr>
+                <td>Computing</td>
+                <td>CS, AI, Cyber Security</td>
+                <td>130k – 190k</td>
+            </tr>
+
+            <tr>
+                <td>Business</td>
+                <td>BBA</td>
+                <td>100k – 150k</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ADMISSION CRITERIA -->
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+
+        <table class="comsatsweightage">
+            <tr><th>Component</th><th>Weightage</th></tr>
+            <tr><td>Entry Test</td><td>60%</td></tr>
+            <tr><td>Intermediate</td><td>30%</td></tr>
+            <tr><td>Matric</td><td>10%</td></tr>
+        </table>
+    </div>
+
+    <!-- TEST MARKS REQUIRED -->
+    <div class="detail-box">
+        <h3>📊 Test Marks Required (Field Wise)</h3>
+
+        <table class="fastadmission-table">
+            <tr><th>Marks %</th><th>Field</th></tr>
+
+            <tr><td>80%+</td><td>CS / AI / Cyber Security</td></tr>
+            <tr><td>70–79%</td><td>Electrical / Mechanical</td></tr>
+            <tr><td>60–69%</td><td>Civil / Software Engineering</td></tr>
+            <tr><td>50–59%</td><td>Business / Management</td></tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="fastfee">
+            <tr><th>Type</th><th>Eligibility</th></tr>
+            <tr><td>Merit Scholarship</td><td>80%+ marks</td></tr>
+            <tr><td>Need Based</td><td>Financial background</td></tr>
+            <tr><td>Sports Scholarship</td><td>National level athletes</td></tr>
+        </table>
+    </div>
+
+    <!-- TYPE -->
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector University</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

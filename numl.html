@@ -1,0 +1,149 @@
+<html>
+<head>
+    <title>NUML Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+<div class="nav-space"></div>
+<div class="details-container">
+
+    <h1>NUML University</h1>
+    <button class="fav-btn" 
+        data-name="NUML University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Islamabad + multiple campuses in Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+        <p>✔ Fall Semester</p>
+        <p>✔ Spring Semester</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Accepted Tests</h3>
+        <p>✔ NUML Entry Test (Main requirement)</p>
+        <p>✔ NTS NAT (acceptable)</p>
+        <p>✔ HAT (limited programs)</p>
+        <p>✔ SAT (select programs)</p>
+        <p>❌ ECAT NOT required</p>
+        <p>❌ ETEA NOT required</p>
+    </div>
+
+    <!-- FEES -->
+    <div class="detail-box">
+        <h3>💰 Fee Structure</h3>
+
+        <table class="fastfee">
+            <tr><th>Program</th><th>Semester Fee</th></tr>
+            <tr><td>CS / IT</td><td>90,000 – 140,000</td></tr>
+            <tr><td>Business</td><td>75,000 – 120,000</td></tr>
+            <tr><td>Languages</td><td>60,000 – 100,000</td></tr>
+            <tr><td>Social Sciences</td><td>55,000 – 90,000</td></tr>
+        </table>
+    </div>
+
+    <!-- ADMISSION CRITERIA -->
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+
+        <table class="comsatsweightage">
+            <tr><th>Component</th><th>Weightage</th></tr>
+            <tr><td>Entry Test (NUML Test / NTS)</td><td>60%</td></tr>
+            <tr><td>Academic Record</td><td>40%</td></tr>
+        </table>
+    </div>
+
+    <!-- REALISTIC MERIT -->
+    <div class="detail-box">
+        <h3>📊 Required Entry Test Marks (REALISTIC)</h3>
+
+        <table class="fastadmission-table">
+            <tr><th>Marks %</th><th>Admission Chances</th></tr>
+
+            <tr>
+                <td>70%+</td>
+                <td>Strong chance for CS / IT</td>
+            </tr>
+
+            <tr>
+                <td>60–69%</td>
+                <td>Business / IT / Management programs</td>
+            </tr>
+
+            <tr>
+                <td>50–59%</td>
+                <td>Languages / Social Sciences</td>
+            </tr>
+
+            <tr>
+                <td>Below 50%</td>
+                <td>Low chance (depends on seat availability)</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="fastfee">
+            <tr><th>Type</th><th>Details</th></tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>Top performing students in semester</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Aid</td>
+                <td>Financial assistance for deserving students</td>
+            </tr>
+
+            <tr>
+                <td>Sibling Discount</td>
+                <td>Fee reduction for multiple siblings</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- TYPE -->
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector University</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

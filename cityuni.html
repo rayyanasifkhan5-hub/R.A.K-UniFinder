@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CUSIT Peshawar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>City University of Science & IT (CUSIT)</h1>
+
+    <button class="fav-btn"
+        data-name="CUSIT Peshawar"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Dalazak Road, Peshawar, Khyber Pakhtunkhwa</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            City University of Science and Information Technology (CUSIT) is a private
+            university in Peshawar known for Computer Science, Engineering, Business,
+            and IT-related programs. It is one of the more established private universities
+            in KPK with modern labs and academic environment.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (Moderate Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 50%–60% in Intermediate<br>
+            ✔ Entry test required (for most programs)<br>
+            ✔ Merit varies by program (65%–75% approx)
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            English + Mathematics + Analytical Reasoning + Subject MCQs
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+                <th>Total Degree Fee</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>95,000 – 110,000 PKR</td>
+                <td>760,000 – 800,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>95,000 – 115,000 PKR</td>
+                <td>780,000 – 850,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Artificial Intelligence</td>
+                <td>100,000 – 120,000 PKR</td>
+                <td>800,000 – 900,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Data Science</td>
+                <td>100,000 – 120,000 PKR</td>
+                <td>800,000 – 900,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+                <th>Total Degree Fee</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>60,000 – 80,000 PKR</td>
+                <td>520,000 – 600,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>65,000 – 85,000 PKR</td>
+                <td>550,000 – 650,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ENGINEERING -->
+    <div class="detail-box">
+        <h3>⚙️ Engineering Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+                <th>Total Degree Fee</th>
+            </tr>
+
+            <tr>
+                <td>Electrical Engineering</td>
+                <td>140,000 – 180,000 PKR</td>
+                <td>1,200,000 – 1,400,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Civil Engineering</td>
+                <td>140,000 – 200,000 PKR</td>
+                <td>1,300,000 – 1,600,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>Up to 50% fee waiver</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Aid</td>
+                <td>Financial assistance available</td>
+            </tr>
+
+            <tr>
+                <td>Sports Quota</td>
+                <td>Fee discount for athletes</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Hostel facilities available for both male and female students with basic amenities.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 12,000 – 25,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Month</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>February</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

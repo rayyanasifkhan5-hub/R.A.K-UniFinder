@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University of Peshawar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Peshawar (UoP)</h1>
+
+    <button class="fav-btn"
+        data-name="University of Peshawar"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <!-- OVERVIEW -->
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>University Road, Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            University of Peshawar is a major public sector institution in KPK, known for its wide academic
+            network, research centers, and diverse student population. It has strong faculties in social sciences,
+            natural sciences, and regional studies, with a focus on academic research and cultural development.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector University (Moderate to High Merit)</p>
+    </div>
+
+    <!-- ADMISSION -->
+    <div class="detail-box">
+        <h3>🎓 Admission Requirements</h3>
+        <p>
+            ✔ Minimum 50%–60% marks in Intermediate / A-Level equivalent<br>
+            ✔ Entry test conducted by ETEA (for most programs)<br>
+            ✔ Merit based on FSC/A-Level + Entry Test<br>
+            ✔ Some departments require interviews or subject tests
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Test</th>
+            </tr>
+
+            <tr><td>BS Computer Science</td><td>40,000 – 60,000 PKR</td><td>ETEA</td></tr>
+            <tr><td>BS Software Engineering</td><td>45,000 – 65,000 PKR</td><td>ETEA</td></tr>
+            <tr><td>BS Information Technology</td><td>35,000 – 55,000 PKR</td><td>ETEA</td></tr>
+        </table>
+    </div>
+
+    <!-- NATURAL SCIENCES -->
+    <div class="detail-box">
+        <h3>🔬 Natural Sciences</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee</th>
+                <th>Test</th>
+            </tr>
+
+            <tr><td>BS Physics</td><td>25,000 – 45,000 PKR</td><td>ETEA</td></tr>
+            <tr><td>BS Chemistry</td><td>25,000 – 45,000 PKR</td><td>ETEA</td></tr>
+            <tr><td>BS Botany</td><td>20,000 – 40,000 PKR</td><td>ETEA</td></tr>
+            <tr><td>BS Zoology</td><td>20,000 – 40,000 PKR</td><td>ETEA</td></tr>
+        </table>
+    </div>
+
+    <!-- SOCIAL SCIENCES -->
+    <div class="detail-box">
+        <h3>🌍 Social Sciences</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee</th>
+                <th>Test</th>
+            </tr>
+
+            <tr><td>BS Economics</td><td>20,000 – 35,000 PKR</td><td>Merit / Test</td></tr>
+            <tr><td>BS Political Science</td><td>18,000 – 30,000 PKR</td><td>Merit</td></tr>
+            <tr><td>BS Sociology</td><td>18,000 – 30,000 PKR</td><td>Merit</td></tr>
+            <tr><td>BS International Relations</td><td>22,000 – 35,000 PKR</td><td>ETEA</td></tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee</th>
+                <th>Test</th>
+            </tr>
+
+            <tr><td>BBA</td><td>45,000 – 70,000 PKR</td><td>ETEA / Test</td></tr>
+            <tr><td>BS Accounting & Finance</td><td>40,000 – 65,000 PKR</td><td>ETEA</td></tr>
+            <tr><td>BS Management Sciences</td><td>40,000 – 65,000 PKR</td><td>ETEA</td></tr>
+        </table>
+    </div>
+
+    <!-- ARTS -->
+    <div class="detail-box">
+        <h3>🎭 Arts & Humanities</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee</th>
+                <th>Test</th>
+            </tr>
+
+            <tr><td>BS English</td><td>20,000 – 35,000 PKR</td><td>Merit</td></tr>
+            <tr><td>BS Urdu</td><td>15,000 – 30,000 PKR</td><td>Merit</td></tr>
+            <tr><td>BS History</td><td>18,000 – 30,000 PKR</td><td>Merit</td></tr>
+            <tr><td>BS Philosophy</td><td>15,000 – 25,000 PKR</td><td>Merit</td></tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            University of Peshawar offers hostel facilities for male and female students,
+            but seats are limited and allocated on merit and distance basis.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 6,000 – 12,000 PKR per month
+        </p>
+
+        <p>
+            Includes shared rooms, mess, security, and study environment.
+        </p>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Details</th>
+            </tr>
+
+            <tr><td>HEC Need-Based</td><td>Full/partial fee coverage</td></tr>
+            <tr><td>KPK Govt Scholarships</td><td>Support for local students</td></tr>
+            <tr><td>Merit Scholarships</td><td>Top performers get fee reduction</td></tr>
+            <tr><td>Ehsaas Program</td><td>Financial aid for deserving students</td></tr>
+        </table>
+    </div>
+
+    <!-- ELIGIBILITY -->
+    <div class="detail-box">
+        <h3>📌 Scholarship Eligibility</h3>
+        <p>
+            ✔ Strong academic record (usually 70%+)<br>
+            ✔ Financial need documents required<br>
+            ✔ Maintain CGPA to continue scholarship
+        </p>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            University of Peshawar is a well-established public university offering affordable education
+            across multiple disciplines. It is especially suitable for students in KPK seeking quality
+            education with low tuition costs and diverse program options.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

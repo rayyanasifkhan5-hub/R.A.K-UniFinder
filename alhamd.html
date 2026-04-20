@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alhamd Islamic University Quetta</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Alhamd Islamic University Quetta</h1>
+
+    <button class="fav-btn"
+        data-name="Alhamd Islamic University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Quetta, Balochistan (Main Campus)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            Alhamd Islamic University is a private sector university offering programs
+            in Islamic Studies, Computer Science, Business Administration, and Social Sciences.
+            It focuses on combining modern education with Islamic values and ethics.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (Moderate Fee Structure)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 45%–60% in Intermediate<br>
+            ✔ Entry test or interview (program dependent)<br>
+            ✔ Merit range: 50%–65%
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test Pattern</h3>
+        <p>
+            English + Basic Math + General Knowledge + Islamic Studies basics
+        </p>
+    </div>
+
+    <!-- COMPUTER SCIENCE -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>60,000 – 90,000 PKR</td>
+                <td>500,000 – 750,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Information Technology</td>
+                <td>55,000 – 80,000 PKR</td>
+                <td>450,000 – 650,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>55,000 – 85,000 PKR</td>
+                <td>450,000 – 700,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>55,000 – 80,000 PKR</td>
+                <td>450,000 – 650,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ISLAMIC STUDIES -->
+    <div class="detail-box">
+        <h3>🕌 Islamic Studies Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BS Islamic Studies</td>
+                <td>30,000 – 50,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Arabic / Shariah Studies</td>
+                <td>30,000 – 50,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit-Based</td>
+                <td>10% – 40% fee reduction</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based</td>
+                <td>Financial assistance for deserving students</td>
+            </tr>
+
+            <tr>
+                <td>Islamic Scholarship</td>
+                <td>Special discount for Islamic Studies students</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel Facilities</h3>
+        <p>
+            Limited hostel facility available. Most students stay in nearby private hostels.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 10,000 – 20,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Admission Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Time</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>February</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

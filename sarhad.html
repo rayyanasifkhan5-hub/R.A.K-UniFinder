@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sarhad University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Sarhad University of Science & Information Technology (SUIT)</h1>
+
+    <button class="fav-btn"
+        data-name="Sarhad University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Peshawar, Khyber Pakhtunkhwa, Pakistan (Ring Road Campus)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            Sarhad University is a private university established in 2001 in Peshawar.
+            It is recognized by HEC and offers a wide range of programs in Computer Science,
+            Engineering, Management Sciences, Health Sciences, Education, and Social Sciences.
+            The university focuses on practical skills and professional development.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            Admission is based on academic performance in FSc / A-Level (minimum 45%–50%).
+            Some programs may require entry test or interview. Merit is generally flexible
+            depending on the program.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure by Field (Approx.)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program / Field</th>
+                <th>Fee (Per Semester, PKR)</th>
+                <th>Approx. Total (PKR)</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>45,000 – 65,000</td>
+                <td>360,000 – 520,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>50,000 – 70,000</td>
+                <td>400,000 – 560,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Information Technology</td>
+                <td>45,000 – 60,000</td>
+                <td>360,000 – 480,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Electrical Engineering</td>
+                <td>60,000 – 80,000</td>
+                <td>480,000 – 640,000</td>
+            </tr>
+
+            <tr>
+                <td>BBA / Business Administration</td>
+                <td>40,000 – 55,000</td>
+                <td>320,000 – 440,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Education / Social Sciences</td>
+                <td>35,000 – 50,000</td>
+                <td>280,000 – 400,000</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Scholarships & Financial Aid (Undergraduate)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Scholarship Type</th>
+                <th>Criteria</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>High marks in FSc / A-Level</td>
+                <td>10% – 50% fee discount</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Aid</td>
+                <td>Financially deserving students</td>
+                <td>Partial fee support</td>
+            </tr>
+
+            <tr>
+                <td>Sibling Discount</td>
+                <td>More than one sibling enrolled</td>
+                <td>10% – 15% fee reduction</td>
+            </tr>
+
+            <tr>
+                <td>Special Scholarships</td>
+                <td>Based on university policy</td>
+                <td>Varies</td>
+            </tr>
+
+            <tr>
+                <td>Entry Test Scholarship</td>
+                <td>High performance (if test required)</td>
+                <td>Up to 30% fee waiver</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏙️ Campuses</h3>
+        <p>
+            Main campus located in Peshawar. The university also offers distance learning programs.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏨 Hostel</h3>
+        <p style="color: #00ffcc; font-weight: bold;">
+            ✅ Hostel facility is available.
+        </p>
+        <p>
+            Monthly hostel fee ranges from approximately 8,000 to 15,000 PKR depending on room type.
+            Mess charges are separate. Limited seats are available for outstation students.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BUITEMS Quetta</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>BUITEMS Quetta</h1>
+
+    <button class="fav-btn"
+        data-name="BUITEMS Quetta"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Takatu Campus & City Campus, Quetta, Balochistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            BUITEMS is one of the most prestigious public sector universities in Balochistan.
+            It is known for producing skilled graduates in engineering, IT, business,
+            and management sciences. The university has modern labs, research centers,
+            and strong industry collaboration compared to most universities in the region.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector University (High Merit in Engineering & CS)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 60%–65% in Intermediate (FSc Pre-Engineering / ICS)<br>
+            ✔ Entry test is compulsory for most programs<br>
+            ✔ Merit depends on program (70%–85% for CS/Engineering)<br>
+            ✔ A-Level students require equivalence certificate
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test Pattern</h3>
+        <p>
+            English + Mathematics + Physics + Analytical Reasoning + IQ section
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>85,000 – 120,000 PKR</td>
+                <td>750,000 – 950,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>90,000 – 125,000 PKR</td>
+                <td>800,000 – 1,000,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Artificial Intelligence</td>
+                <td>95,000 – 130,000 PKR</td>
+                <td>850,000 – 1,050,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Data Science</td>
+                <td>95,000 – 130,000 PKR</td>
+                <td>850,000 – 1,050,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ENGINEERING -->
+    <div class="detail-box">
+        <h3>⚙️ Engineering Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>Electrical Engineering</td>
+                <td>120,000 – 160,000 PKR</td>
+                <td>1,100,000 – 1,400,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Civil Engineering</td>
+                <td>120,000 – 160,000 PKR</td>
+                <td>1,100,000 – 1,400,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business & Management Sciences</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>70,000 – 95,000 PKR</td>
+                <td>600,000 – 800,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>75,000 – 100,000 PKR</td>
+                <td>650,000 – 850,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>Up to 50% fee waiver for top students</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Scholarship</td>
+                <td>Financial assistance for deserving students</td>
+            </tr>
+
+            <tr>
+                <td>HEC Scholarships</td>
+                <td>External national funding support</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel Facilities</h3>
+        <p>
+            BUITEMS provides separate hostel facilities for boys and girls with security,
+            mess, and basic accommodation facilities.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 12,000 – 25,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Admission Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Time</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September – October</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>February (limited programs)</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

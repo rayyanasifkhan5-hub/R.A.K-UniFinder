@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CUST - Capital University of Science and Technology</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students explore universities, compare programs,
+                    and understand admissions easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Capital University of Science and Technology (CUST)</h1>
+
+    <button class="fav-btn"
+        data-name="CUST University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Islamabad Expressway, Kahuta Road, Islamabad, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            Capital University of Science and Technology (CUST) is a private university in Islamabad
+            known for its strong focus on engineering, computer science, business studies, and emerging technologies.
+            It emphasizes research-based learning, practical skills, and industry collaboration.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private Sector Chartered University (Recognized by HEC Pakistan)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            Admission at CUST is moderately competitive and based on academic performance.
+            Requirements generally include:
+            <br>✔ Minimum 50%–60% marks in Intermediate (or equivalent A-Levels)
+            <br>✔ Entry test or university aptitude assessment
+            <br>✔ Some programs require interview or subject evaluation
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test / Requirements</h3>
+        <p>
+            CUST conducts its own admission test or accepts other standardized test scores.
+            The test usually includes:
+            <br>• English comprehension
+            <br>• Mathematics (for engineering/CS programs)
+            <br>• Logical reasoning
+            <br>• Basic analytical MCQs
+            <br><br>
+            Some applicants may be exempt if they have good SAT or NTS scores.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure (Approx.)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>110,000 – 160,000 PKR</td>
+                <td>9 – 14 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Cyber Security</td>
+                <td>130,000 – 175,000 PKR</td>
+                <td>11 – 16 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>120,000 – 170,000 PKR</td>
+                <td>10 – 15 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Civil Engineering</td>
+                <td>130,000 – 180,000 PKR</td>
+                <td>11 – 16 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Mechanical Engineering</td>
+                <td>130,000 – 185,000 PKR</td>
+                <td>11 – 17 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>Electrical Engineering</td>
+                <td>130,000 – 180,000 PKR</td>
+                <td>11 – 16 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>BBA / Business Administration</td>
+                <td>100,000 – 150,000 PKR</td>
+                <td>8 – 13 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>Data Science / AI Related Fields</td>
+                <td>120,000 – 170,000 PKR</td>
+                <td>10 – 15 lakh PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Eligibility</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>High academic marks (70%+)</td>
+                <td>10% – 50% fee discount</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Aid</td>
+                <td>Financially deserving students</td>
+                <td>Partial tuition support</td>
+            </tr>
+
+            <tr>
+                <td>Entry Test Scholarship</td>
+                <td>High score in admission test</td>
+                <td>Fee reduction</td>
+            </tr>
+
+            <tr>
+                <td>Sibling Discount</td>
+                <td>More than one family member enrolled</td>
+                <td>Fee concession</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            CUST does not have large on-campus hostel blocks like public universities,
+            but provides limited hostel facilities for outstation students.
+        </p>
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel fee: approximately 18,000 – 40,000 PKR per month depending on room and facilities
+        </p>
+        <p>
+            Many students also live in nearby areas of Islamabad such as Soan Garden, DHA Phase 2, and Khanna Pul.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💻 Academic Strength</h3>
+        <p>
+            CUST is particularly strong in:
+            <br>✔ Computer Science & Software Engineering
+            <br>✔ Electrical & Electronics Engineering
+            <br>✔ Business & Management Sciences
+            <br>✔ Emerging tech fields like AI and Data Science
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🌍 Recognition</h3>
+        <p>
+            CUST is recognized by the Higher Education Commission (HEC) of Pakistan
+            and is known for producing industry-ready graduates in IT and engineering fields.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            CUST is a strong private university for students interested in IT, engineering, and business fields.
+            It offers modern education, decent facilities, and a balanced admission system compared to top-tier universities.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

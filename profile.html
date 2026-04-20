@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Profile - UniFinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-page">
+
+<div class="profile-bg">
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <div class="overlay"></div>
+
+    <div class="glass-card">
+
+        <h2>🎓 My Profile</h2>
+
+        <form>
+
+            <div class="input-box">
+                <input type="text" id="name" required>
+                <label>Name</label>
+            </div>
+
+            <div class="input-box">
+                <input type="number" id="percent" required>
+                <label>Percentage</label>
+            </div>
+
+            <div class="input-box">
+                <select required>
+                    <option value="" disabled selected></option>
+                    <option value="cs">Computer Science</option>
+                    <option value="eng">Engineering</option>
+                    <option value="biz">Business</option>
+                    <option value="sci">Science</option>
+                    <option value="arts">Arts</option>
+                </select>
+                <label>Field</label>
+            </div>
+
+            <button type="submit" onclick="saveProfile()">Save Profile</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

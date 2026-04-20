@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iqra University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+<div class="details-container">
+
+    <h1>Qarshi University (QU)</h1>
+
+    <button class="fav-btn" data-name="Qarshi University" onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Raiwind Road, Lahore, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            Qarshi University is a private institution in Lahore known for its focus
+            on healthcare sciences, pharmacy, business, and emerging IT fields.
+            It is backed by the Qarshi Industries group and offers a modern campus environment.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (Moderate Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Requirement</h3>
+        <p>
+            ✔ Minimum 50%–60% in Intermediate<br>
+            ✔ University Entry Test / Interview<br>
+            ✔ Merit varies by program
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            English + Basic Math + Subject-based MCQs (depending on program)
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BS Computer Science</td><td>110,000 – 150,000 PKR</td></tr>
+            <tr><td>Software Engineering</td><td>120,000 – 160,000 PKR</td></tr>
+            <tr><td>Information Technology</td><td>100,000 – 140,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- PHARMACY & HEALTH -->
+    <div class="detail-box">
+        <h3>💊 Pharmacy & Health Sciences</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>Doctor of Pharmacy (Pharm-D)</td><td>180,000 – 220,000 PKR</td></tr>
+            <tr><td>Medical Lab Technology</td><td>120,000 – 160,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BBA</td><td>100,000 – 140,000 PKR</td></tr>
+            <tr><td>BS Accounting & Finance</td><td>110,000 – 150,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Hostel and transport facilities available for students.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 12,000 – 25,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr><th>Type</th><th>Benefit</th></tr>
+
+            <tr><td>Merit-Based</td><td>Up to 50% fee waiver</td></tr>
+            <tr><td>Need-Based</td><td>Financial aid available</td></tr>
+            <tr><td>Industry Support</td><td>Scholarships by Qarshi Group</td></tr>
+        </table>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+        <table class="entrytest-table">
+            <tr><th>Session</th><th>Start Month</th></tr>
+
+            <tr><td>Fall Intake</td><td>September / October</td></tr>
+            <tr><td>Spring Intake</td><td>February / March</td></tr>
+        </table>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UOL Lahore - University of Lahore</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students explore universities, compare programs,
+                    and understand admissions easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Lahore (UOL), Lahore</h1>
+
+    <button class="fav-btn"
+        data-name="University of Lahore"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <!-- ================= OVERVIEW ================= -->
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Main Campus: Defence Road, Lahore, Punjab, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            University of Lahore (UOL) is one of the largest private universities in Pakistan.
+            It offers a wide range of programs including medical sciences, engineering,
+            computing, arts, law, business, and social sciences. It is known for strong
+            medical and health sciences departments.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (HEC Recognized, PMDC affiliated for medical programs)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Requirements</h3>
+        <p>
+            ✔ Minimum 50% – 60% marks in Intermediate / A-Levels equivalent<br>
+            ✔ Entry test required for most programs<br>
+            ✔ Medical programs require MDCAT qualification<br>
+            ✔ Some programs require interview
+        </p>
+    </div>
+
+    <!-- ================= MEDICAL ================= -->
+    <div class="detail-box">
+        <h3>🩺 Medical & Health Sciences</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>MBBS</td><td>600,000 – 850,000 PKR</td></tr>
+            <tr><td>BDS (Dentistry)</td><td>450,000 – 700,000 PKR</td></tr>
+            <tr><td>DPT (Physical Therapy)</td><td>180,000 – 240,000 PKR</td></tr>
+            <tr><td>BS Nursing</td><td>150,000 – 200,000 PKR</td></tr>
+            <tr><td>Pharm-D</td><td>220,000 – 300,000 PKR</td></tr>
+            <tr><td>Medical Lab Technology</td><td>160,000 – 200,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= COMPUTING ================= -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Computer Science</td><td>190,000 – 240,000 PKR</td></tr>
+            <tr><td>Software Engineering</td><td>200,000 – 250,000 PKR</td></tr>
+            <tr><td>Artificial Intelligence</td><td>190,000 – 240,000 PKR</td></tr>
+            <tr><td>Cyber Security</td><td>180,000 – 230,000 PKR</td></tr>
+            <tr><td>Data Science</td><td>180,000 – 230,000 PKR</td></tr>
+            <tr><td>Information Technology</td><td>170,000 – 210,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= ENGINEERING ================= -->
+    <div class="detail-box">
+        <h3>⚙️ Engineering Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>Electrical Engineering</td><td>220,000 – 280,000 PKR</td></tr>
+            <tr><td>Mechanical Engineering</td><td>230,000 – 290,000 PKR</td></tr>
+            <tr><td>Civil Engineering</td><td>230,000 – 290,000 PKR</td></tr>
+            <tr><td>Software Engineering</td><td>200,000 – 250,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= BUSINESS ================= -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BBA</td><td>180,000 – 230,000 PKR</td></tr>
+            <tr><td>BS Accounting & Finance</td><td>170,000 – 220,000 PKR</td></tr>
+            <tr><td>BS Economics</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>MBA</td><td>200,000 – 260,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= LAW ================= -->
+    <div class="detail-box">
+        <h3>⚖️ Law</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>LLB</td><td>220,000 – 300,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= SOCIAL SCIENCES ================= -->
+    <div class="detail-box">
+        <h3>🌍 Social Sciences & Arts</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Psychology</td><td>150,000 – 200,000 PKR</td></tr>
+            <tr><td>BS English</td><td>130,000 – 170,000 PKR</td></tr>
+            <tr><td>BS International Relations</td><td>150,000 – 200,000 PKR</td></tr>
+            <tr><td>BS Media & Communication</td><td>160,000 – 210,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= HOSTEL ================= -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            University of Lahore provides separate hostel facilities for boys and girls
+            with security and basic amenities.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 25,000 – 45,000 PKR per month
+        </p>
+
+        <p>
+            Includes furnished rooms, mess, WiFi, laundry, and transport access.
+        </p>
+    </div>
+
+    <!-- ================= SCHOLARSHIPS ================= -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr><td>Merit Scholarship</td><td>Up to 100% fee discount</td></tr>
+            <tr><td>Need-Based Aid</td><td>Financial assistance</td></tr>
+            <tr><td>Medical Scholarships</td><td>Special discounts for MBBS/BDS</td></tr>
+            <tr><td>Sports Scholarship</td><td>Fee reduction based on performance</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= SUMMARY ================= -->
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            University of Lahore (UOL) is one of the biggest private universities in Pakistan,
+            especially strong in medical, engineering, and computer science fields.
+            It offers a wide variety of programs with modern facilities and industry exposure.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

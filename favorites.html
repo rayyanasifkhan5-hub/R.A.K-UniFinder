@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favorites</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+
+<div class="favorites-container">
+
+    <h1>❤️ My Favorite Universities</h1>
+
+    <div class="favorites-card">
+        <ul id="favList"></ul>
+    </div>
+
+</div>
+
+<script>
+function showFavorites() {
+    let data = localStorage.getItem("favorites");
+    document.getElementById("debugOutput").innerText = data;
+}
+
+function loadFavorites() {
+    let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+    let list = document.getElementById("favList");
+
+    if (favorites.length === 0) {
+        list.innerHTML = "<li>No favorites added yet</li>";
+        return;
+    }
+
+    list.innerHTML = "";
+
+    favorites.forEach(university => {
+        list.innerHTML += "<li>🎓 " + university + "</li>";
+    });
+}
+
+loadFavorites();
+</script>
+
+</body>
+</html>

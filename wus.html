@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women University Swabi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Women University Swabi</h1>
+
+    <button class="fav-btn"
+        data-name="Women University Swabi"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Maneri Payan, Swabi, Khyber Pakhtunkhwa</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            Women University Swabi is a public sector women-only university established
+            to provide higher education opportunities for female students in Khyber Pakhtunkhwa.
+            It offers programs in science, arts, business, and computer science with affordable fees.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Women University (Low Fee Structure)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 45%–60% Intermediate<br>
+            ✔ Entry test required for CS and science programs<br>
+            ✔ Merit range: 50%–70%
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test Pattern</h3>
+        <p>
+            English + Mathematics + General Science + IQ + Analytical Reasoning
+        </p>
+    </div>
+
+    <!-- CS -->
+    <div class="detail-box">
+        <h3>💻 Computer Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>30,000 – 50,000 PKR</td>
+                <td>280,000 – 450,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Information Technology</td>
+                <td>25,000 – 45,000 PKR</td>
+                <td>250,000 – 400,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCIENCE -->
+    <div class="detail-box">
+        <h3>🔬 Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BS Physics</td>
+                <td>20,000 – 35,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Chemistry</td>
+                <td>20,000 – 35,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Mathematics</td>
+                <td>20,000 – 35,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>35,000 – 55,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>35,000 – 55,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit-Based</td>
+                <td>Fee reduction for top students</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based</td>
+                <td>Financial support for deserving students</td>
+            </tr>
+
+            <tr>
+                <td>Government Scholarships</td>
+                <td>HEC + KP government support</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel Facilities</h3>
+        <p>
+            Hostel is available for female students with limited seats and strict security.
+            Many students also use nearby private accommodation.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 8,000 – 18,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Admission Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Time</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>Limited programs</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

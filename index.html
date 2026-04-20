@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>R.A.K UniFinder</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+    <header>
+        <a href="#" class="logo">
+            <i class="fa-solid fa-code"></i>
+            <span class="logo-text">R.A.K UniFinder</span>
+        </a>
+    
+        <nav>
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+
+        <ul id="suggestions"></ul>
+
+        <h1>Select Your City</h1>
+
+        <div class="buttons">
+            <button onclick="showUniversities('islamabad')">Islamabad</button>
+            <button onclick="showUniversities('rawalpindi')">Rawalpindi</button>
+            <button onclick="showUniversities('lahore')">Lahore</button>
+            <button onclick="showUniversities('peshawar')">Peshawar</button>
+            <button onclick="showUniversities('swabi')">Swabi</button>
+            <button onclick="showUniversities('karachi')">Karachi</button>
+            <button onclick="showUniversities('quetta')">Quetta</button>
+            <button onclick="showUniversities('abbottabad')">Abbottabad</button>
+        </div>
+
+        <div id="percentageSection" style="display:none;">
+        <h2>Merit Achieved</h2>
+
+            <button onclick="filterUniversities(80)">80% - 90%</button>
+            <button onclick="filterUniversities(70)">70% - 79%</button>
+            <button onclick="filterUniversities(60)">60% - 69%</button>
+            <button onclick="filterUniversities(50)">50% - 59%</button>
+        </div>
+
+        <!-- Result Section -->
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search university..." onkeyup="searchUniversity()">
+            <span class="search-icon">🔍</span>
+        </div>
+
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>Get Help</h3>
+            <a href="faq.html">FAQs</a>
+            <a href="admission.html">Admission Guide</a>
+            <a href="compare.html">Compare Help</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Me</h3>
+            <p>Email: asifkhanrayyan123@gmail.com</p>
+            <p>Instagram: <strong>@rayyan_asif_khan</strong></p>
+            <p>Rawalpindi, Pakistan</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="ai-advisor.html">AI Advisor</a>
+            <a href="favorites.html">Favorites</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Profiles</h3>
+             <a href="profile.html">🎓 My Profile</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 R.A.K UniFinder | All Rights Reserved</p>
+    </div>
+
+</footer>
+</body>
+</html>

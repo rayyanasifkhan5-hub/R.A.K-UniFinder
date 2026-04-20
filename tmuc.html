@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TMUC - The Millennium Universal College</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>The Millennium Universal College (TMUC)</h1>
+
+    <button class="fav-btn"
+        data-name="TMUC"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Islamabad, Lahore, Karachi (Main Campuses in major cities of Pakistan)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About TMUC</h3>
+        <p>
+            The Millennium Universal College (TMUC) is a private higher education institute in Pakistan
+            offering internationally recognized UK-based degrees. It operates in collaboration with
+            foreign universities and awarding bodies. TMUC is known for modern teaching methods,
+            professional programs, and international study pathways.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private College / International Degree Awarding Institute (UK Affiliated Programs)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            Admission is generally simple compared to top public universities.
+            Students with 50% or above marks in Intermediate or equivalent A-Level qualification can apply.
+            Some programs require an interview or basic aptitude/English assessment.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test / Requirements</h3>
+        <p>
+            TMUC does NOT conduct highly competitive entry tests like engineering universities.
+            However, some programs may include:
+            <br>✔ English proficiency test
+            <br>✔ Basic aptitude assessment
+            <br>✔ Interview (for Law, Media, or Business programs)
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure (Approx.)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee per Semester</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BBA / Business Studies</td>
+                <td>120,000 – 200,000 PKR</td>
+                <td>10 – 18 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>150,000 – 250,000 PKR</td>
+                <td>12 – 20 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>LLB (UK Pathway Program)</td>
+                <td>200,000 – 350,000 PKR</td>
+                <td>20 – 35 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>Media / Film / Design</td>
+                <td>150,000 – 220,000 PKR</td>
+                <td>12 – 18 lakh PKR</td>
+            </tr>
+
+            <tr>
+                <td>ACCA / Professional Programs</td>
+                <td>Varies</td>
+                <td>Depends on papers</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Criteria</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>Good academic record (70%+)</td>
+                <td>10% – 50% fee discount</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Aid</td>
+                <td>Financial need</td>
+                <td>Partial tuition support</td>
+            </tr>
+
+            <tr>
+                <td>Early Admission Discount</td>
+                <td>Apply before deadline</td>
+                <td>Fee reduction</td>
+            </tr>
+
+            <tr>
+                <td>Partner Scholarships</td>
+                <td>UK pathway programs</td>
+                <td>International scholarship support</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p style="color:#00ffcc; font-weight:bold;">
+            ❌ TMUC does NOT have its own dedicated hostel system.
+        </p>
+        <p>
+            Students usually live in private hostels or apartments near campus.
+            Common areas include H-11, G-10, and I-10 in Islamabad.
+            Hostel cost ranges from 15,000 – 45,000 PKR per month depending on facilities.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🌍 Degree Recognition</h3>
+        <p>
+            TMUC offers UK-affiliated degrees through international partner universities.
+            These degrees are globally recognized and suitable for students planning to
+            work or study abroad.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📊 Summary</h3>
+        <p>
+            TMUC is ideal for students who want an international degree, flexible admission process,
+            and UK-based education system. It is not as competitive as public universities like NUST or FAST,
+            but is a strong option for studying abroad pathways.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

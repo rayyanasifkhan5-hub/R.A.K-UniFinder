@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NUST Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>NUST University</h1>
+
+    <button class="fav-btn" 
+        data-name="NUST University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Islamabad (H-12 + EME + MCS + NBC campuses)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Programs Offered</h3>
+        <ul>
+            <li>Computer Science, Artificial Intelligence, Data Science</li>
+            <li>Software Engineering, Cyber Security</li>
+            <li>Electrical, Mechanical, Civil, Chemical Engineering</li>
+            <li>Aerospace, Avionics Engineering</li>
+            <li>BBA, Accounting & Finance, Tourism & Hospitality</li>
+            <li>Psychology, Mass Communication, Economics</li>
+            <li>Physics, Mathematics, Biotechnology</li>
+            <li>Architecture, Industrial Design</li>
+        </ul>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure (Official 2025–26)</h3>
+
+        <table class="fastfee">
+            <tr>
+                <th>Category</th>
+                <th>Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>Engineering / CS / AI / DS</td>
+                <td>Rs. 197,050</td>
+            </tr>
+
+            <tr>
+                <td>Business / Social Sciences</td>
+                <td>Rs. 275,400</td>
+            </tr>
+
+            <tr>
+                <td>Misc Charges</td>
+                <td>Rs. 5,000</td>
+            </tr>
+        </table>
+
+        <p><strong>One-time:</strong> Admission Rs. 35,000 + Security Rs. 10,000</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+
+        <p>Minimum <strong>60%</strong> in FSC / A-Level</p>
+
+        <table class="comsatsweightage">
+            <tr>
+                <th>Component</th>
+                <th>Weightage</th>
+            </tr>
+
+            <tr>
+                <td>NET</td>
+                <td>75%</td>
+            </tr>
+
+            <tr>
+                <td>FSC / A-Level</td>
+                <td>25%</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>📊 Merit Estimate (Important)</h3>
+
+        <table class="fastadmission-table">
+            <tr>
+                <th>Field</th>
+                <th>Aggregate</th>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>80%+</td>
+            </tr>
+
+            <tr>
+                <td>Computer Science</td>
+                <td>78% – 82%</td>
+            </tr>
+
+            <tr>
+                <td>Artificial Intelligence</td>
+                <td>78%+</td>
+            </tr>
+
+            <tr>
+                <td>Electrical Engineering</td>
+                <td>72% – 78%</td>
+            </tr>
+
+            <tr>
+                <td>Mechanical Engineering</td>
+                <td>70% – 75%</td>
+            </tr>
+
+            <tr>
+                <td>BBA / ACF</td>
+                <td>75%+</td>
+            </tr>
+
+            <tr>
+                <td>Psychology</td>
+                <td>70%+</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Accepted Entry Tests</h3>
+
+        <table class="test-pattern-for-fintech">
+            <tr>
+                <th>Test</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>NET</td>
+                <td>Main Test</td>
+            </tr>
+
+            <tr>
+                <td>SAT</td>
+                <td>Limited Seats</td>
+            </tr>
+
+            <tr>
+                <td>ACT</td>
+                <td>Limited Seats</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏠 Hostel & Accommodation</h3>
+        <ul>
+            <li>Hostel Fee: Rs. 25,000 – 40,000 / semester</li>
+            <li>Mess: Rs. 18,000 – 25,000 / month</li>
+        </ul>
+    </div>
+
+    <div class="detail-box">
+        <h3>📅 Admission Sessions</h3>
+        <ul>
+            <li>Fall (Main Intake)</li>
+            <li>Spring (Limited Programs)</li>
+        </ul>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

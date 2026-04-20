@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UET - University of Engineering & Technology</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students explore universities, compare programs,
+                    and understand admissions easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Engineering and Technology (UET)</h1>
+
+    <button class="fav-btn"
+        data-name="UET Lahore"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Peshawar, Lahore, Pakistan (Main Campus: G.T. Road, Lahore)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            The University of Engineering and Technology (UET) Lahore is one of the oldest and most prestigious
+            engineering universities in Pakistan. It is known for producing top engineers in Pakistan and abroad.
+            It focuses on engineering, technology, applied sciences, and research-based education.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector Engineering University (Government of Punjab)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            Admission is strictly merit-based and highly competitive.
+            Requirements include:
+            <br>✔ Intermediate (Pre-Engineering) or equivalent (A-Level with equivalence)
+            <br>✔ ECAT Entry Test (mandatory)
+            <br>✔ Merit based on FSC + ECAT marks
+            <br>✔ Domicile requirement (Punjab or other reserved quotas)
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test (ECAT)</h3>
+        <p>
+            ECAT is compulsory for all engineering admissions.
+            It includes:
+            <br>• Mathematics (major weightage)
+            <br>• Physics
+            <br>• Chemistry or Computer Science
+            <br>• English basics
+            <br><br>
+            Merit is calculated from:
+            <br><b>FSc (70%) + ECAT (30%)</b>
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure (A1 / A2 System)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Category</th>
+                <th>Type</th>
+                <th>Fee per Semester</th>
+            </tr>
+
+            <tr>
+                <td>A1</td>
+                <td>Open Merit (Highly Subsidized)</td>
+                <td>55,000 – 70,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>A2</td>
+                <td>Partially Subsidized</td>
+                <td>90,000 – 120,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>S / Self Finance</td>
+                <td>Non-Subsidized</td>
+                <td>180,000 – 300,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>⚙️ Engineering Programs (Major Fields)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Availability</th>
+            </tr>
+
+            <tr>
+                <td>Electrical Engineering</td>
+                <td>Available (Most Competitive)</td>
+            </tr>
+
+            <tr>
+                <td>Mechanical Engineering</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Civil Engineering</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Computer Engineering</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Computer Science</td>
+                <td>Available in some campuses</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>✈️ Aviation / Aerospace</h3>
+        <p>
+            UET does NOT offer a separate BS Aviation degree.
+            However:
+            <br>✔ Mechanical Engineering can lead to aerospace/aviation industry
+            <br>✔ Electrical Engineering is used in avionics systems
+            <br><br>
+            For aviation-specific degrees, students usually consider other universities.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            UET provides on-campus hostels for male and female students.
+            Accommodation is limited and given on merit/distance basis.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: approx 8,000 – 15,000 PKR per month (subsidized rooms)
+        </p>
+
+        <p>
+            Rooms include basic facilities, shared washrooms, and mess system.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Eligibility</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Need-Based Scholarship</td>
+                <td>Low-income students</td>
+                <td>Partial fee support</td>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>High academic performance</td>
+                <td>Fee concession</td>
+            </tr>
+
+            <tr>
+                <td>Honhaar Program</td>
+                <td>Top Punjab students</td>
+                <td>Major subsidy support</td>
+            </tr>
+
+            <tr>
+                <td>Government Scholarships</td>
+                <td>Reserved quota students</td>
+                <td>Full/partial funding</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🌍 Recognition</h3>
+        <p>
+            UET Lahore is recognized by HEC Pakistan and is one of the top engineering institutions in the country.
+            Its degrees are highly valued in both local and international engineering industries.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            UET Lahore/Peshawar is a top-tier engineering university in Pakistan.
+            It is best for students who want engineering careers in Electrical, Mechanical, Civil, or Computer fields
+            with strong industry recognition and low subsidized fees.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

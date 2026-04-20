@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GCU Lahore - Government College University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Government College University (GCU), Lahore</h1>
+
+    <button class="fav-btn"
+        data-name="GCU Lahore"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <!-- OVERVIEW -->
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Downtown Lahore, Punjab, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            Government College University Lahore is one of Pakistan’s oldest and most prestigious public institutions.
+            Known for strong academics, historical legacy, and notable alumni, GCU offers programs in sciences,
+            arts, social sciences, and commerce with a focus on research and critical thinking.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p> Government (Highly Competitive Merit)</p>
+    </div>
+
+    <!-- ADMISSION -->
+    <div class="detail-box">
+        <h3>🎓 Admission Requirements</h3>
+        <p>
+            ✔ Minimum 60% marks in Intermediate / A-Level equivalent<br>
+            ✔ Entry test conducted by GCU (for most programs)<br>
+            ✔ Merit based on academic + test performance<br>
+            ✔ Some departments may require interviews
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Computer Science</td><td>45,000 – 65,000 PKR</td></tr>
+            <tr><td>BS Software Engineering</td><td>50,000 – 70,000 PKR</td></tr>
+            <tr><td>BS Information Technology</td><td>40,000 – 60,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- NATURAL SCIENCES -->
+    <div class="detail-box">
+        <h3>🔬 Natural Sciences</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Physics</td><td>35,000 – 55,000 PKR</td></tr>
+            <tr><td>BS Chemistry</td><td>35,000 – 55,000 PKR</td></tr>
+            <tr><td>BS Mathematics</td><td>30,000 – 50,000 PKR</td></tr>
+            <tr><td>BS Statistics</td><td>30,000 – 50,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- SOCIAL SCIENCES -->
+    <div class="detail-box">
+        <h3>🌍 Social Sciences</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Economics</td><td>30,000 – 50,000 PKR</td></tr>
+            <tr><td>BS Political Science</td><td>25,000 – 45,000 PKR</td></tr>
+            <tr><td>BS International Relations</td><td>30,000 – 50,000 PKR</td></tr>
+            <tr><td>BS Psychology</td><td>35,000 – 55,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ARTS -->
+    <div class="detail-box">
+        <h3>🎭 Arts & Humanities</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS English Literature</td><td>25,000 – 45,000 PKR</td></tr>
+            <tr><td>BS Urdu</td><td>20,000 – 40,000 PKR</td></tr>
+            <tr><td>BS Philosophy</td><td>20,000 – 40,000 PKR</td></tr>
+            <tr><td>BS Islamic Studies</td><td>20,000 – 40,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- COMMERCE -->
+    <div class="detail-box">
+        <h3>💼 Commerce & Management</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>B.Com</td><td>25,000 – 45,000 PKR</td></tr>
+            <tr><td>BS Accounting & Finance</td><td>35,000 – 55,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            GCU provides limited hostel accommodation mainly for outstation students.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 8,000 – 15,000 PKR per month
+        </p>
+
+        <p>
+            Facilities include basic furnished rooms, mess, study halls, and security.
+        </p>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr><td>Merit Scholarship</td><td>Top position holders get fee reduction</td></tr>
+            <tr><td>Need-Based Aid</td><td>Financial support for deserving students</td></tr>
+            <tr><td>Punjab Govt Scholarships</td><td>PEEF & other govt programs</td></tr>
+            <tr><td>Research Scholarships</td><td>Support for postgraduate students</td></tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIP ELIGIBILITY -->
+    <div class="detail-box">
+        <h3>📌 Scholarship Eligibility</h3>
+        <p>
+            ✔ High academic performance (usually 80%+)<br>
+            ✔ Financial need proof for need-based aid<br>
+            ✔ Consistent GPA required to continue scholarship
+        </p>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            GCU Lahore is an excellent choice for students seeking quality education at low cost.
+            It is especially strong in sciences and humanities, offering a historic campus environment,
+            strong academic culture, and high merit competition.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

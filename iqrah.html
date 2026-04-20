@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iqra University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Iqra University</h1>
+
+    <button class="fav-btn"
+        data-name="Iqra University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Peshawar (Main Campus), Islamabad Campus</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            Iqra University is a private university in Pakistan known for business,
+            computer science, media studies, and engineering programs. It is one of
+            the largest private universities in Pakistan with multiple campuses.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            Admission is based on academic record (FSc/A-Level) and entry test/interview
+            depending on the program. Merit varies by department.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure by Field (Approx.)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program / Field</th>
+                <th>Fee (Per Semester, PKR)</th>
+                <th>Approx. Total (PKR)</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>90,000 – 120,000</td>
+                <td>720,000 – 960,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>95,000 – 130,000</td>
+                <td>760,000 – 1,040,000</td>
+            </tr>
+
+            <tr>
+                <td>BBA / Business Programs</td>
+                <td>80,000 – 110,000</td>
+                <td>640,000 – 880,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Media Studies</td>
+                <td>75,000 – 100,000</td>
+                <td>600,000 – 800,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Electrical Engineering</td>
+                <td>100,000 – 140,000</td>
+                <td>800,000 – 1,120,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Cyber Security</td>
+                <td>~150,000 – 180,000</td>
+                <td>~1,200,000 – 1,440,000</td>
+            </tr>
+            <tr>
+                <td>BE Information Security</td>
+                <td>~160,000 – 200,000</td>
+                <td>~1,280,000 – 1,600,000</td>
+            </tr>
+            <tr>
+                <td>BE Mechanical / Civil Engineering</td>
+                <td>~150,000 – 210,000</td>
+                <td>~1,200,000 – 1,680,000</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Scholarships & Financial Aid</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Scholarship Type</th>
+                <th>Criteria</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>High academic performance / top position</td>
+                <td>25% – 100% fee waiver</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based Aid</td>
+                <td>Financially deserving students</td>
+                <td>Partial fee support</td>
+            </tr>
+
+            <tr>
+                <td>Sports Scholarship</td>
+                <td>National/University level athletes</td>
+                <td>Fee discount</td>
+            </tr>
+
+            <tr>
+                <td>Alumni / Special Quota</td>
+                <td>Special cases & internal policy</td>
+                <td>Discounted tuition</td>
+            </tr>
+        </table>
+
+        <table class="entrytest-table">
+            <tr><th>Scholarship Type</th><th>Criteria</th><th>Benefit</th></tr>
+            <tr><td>Admission Merit</td><td>50–60% / entry test</td><td>~5–10%</td></tr>
+            <tr><td>Admission Merit</td><td>60–70%</td><td>~10–15%</td></tr>
+            <tr><td>Admission Merit</td><td>70–75%</td><td>~15–25%</td></tr>
+            <tr><td>Admission Merit</td><td>75–80%</td><td>~20–30%</td></tr>
+            <tr><td>Admission Merit</td><td>>85%</td><td>~30–35%</td></tr>
+            <tr><td>Semester GPA Scholarship</td><td>GPA 3.50–3.74</td><td>20% tuition</td></tr>
+            <tr><td>Semester GPA Scholarship</td><td>GPA 3.75–3.99</td><td>40% tuition</td></tr>
+            <tr><td>Semester GPA Scholarship</td><td>GPA 4.00</td><td>60% tuition</td></tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏙️ Campuses</h3>
+        <p>
+            Main campus in Karachi with additional campuses in Islamabad and other cities.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏨 Hostel Fees (Per Month)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Hostel Type</th>
+                <th>Fee (PKR)</th>
+            </tr>
+
+            <tr>
+                <td>Shared Room</td>
+                <td>20,000 – 30,000</td>
+            </tr>
+
+            <tr>
+                <td>Standard Room</td>
+                <td>25,000 – 35,000</td>
+            </tr>
+
+            <tr>
+                <td>Single Room</td>
+                <td>35,000 – 45,000</td>
+            </tr>
+        </table>
+
+        <p style="font-size:14px; margin-top:8px;">
+            *Hostel charges vary by campus, availability, and room type. Mess charges are usually separate.*
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

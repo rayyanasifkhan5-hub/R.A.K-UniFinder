@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aga Khan University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+<div class="nav-space"></div>
+<div class="details-container">
+
+    <h1>Aga Khan University (AKU)</h1>
+
+    <button class="fav-btn" data-name="Aga Khan University" onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Main Campus: Karachi, Pakistan (Stadium Road)</p>
+        <p>Lahore presence: Medical centres & outreach programs</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            Aga Khan University is one of Pakistan’s most prestigious private institutions,
+            internationally recognized for excellence in medical education, research,
+            and healthcare services. It follows global standards and offers highly
+            competitive programs.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private Medical & Research University (Very High Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Requirement</h3>
+        <p>
+            ✔ Minimum 70%+ in FSc (Pre-Medical)<br>
+            ✔ AKU Entry Test mandatory<br>
+            ✔ Strong academic record required<br>
+            ✔ Interviews for shortlisted candidates
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            Biology + Chemistry + Physics + English + Analytical Reasoning
+        </p>
+    </div>
+
+    <!-- MEDICAL PROGRAMS -->
+    <div class="detail-box">
+        <h3>🩺 Medical Programs</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Year Fee</th></tr>
+
+            <tr><td>MBBS</td><td>2,500,000 – 3,000,000 PKR</td></tr>
+            <tr><td>School of Nursing (BScN)</td><td>500,000 – 800,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- GRADUATE PROGRAMS -->
+    <div class="detail-box">
+        <h3>🎓 Graduate Programs</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Year Fee</th></tr>
+
+            <tr><td>Public Health</td><td>400,000 – 700,000 PKR</td></tr>
+            <tr><td>Healthcare Management</td><td>400,000 – 600,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Hostel facilities available mainly at Karachi campus with high-quality accommodation.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 20,000 – 40,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr><th>Type</th><th>Benefit</th></tr>
+
+            <tr><td>Need-Based</td><td>Up to 100% financial assistance</td></tr>
+            <tr><td>Merit-Based</td><td>Partial fee waivers</td></tr>
+            <tr><td>International Grants</td><td>Funding for research students</td></tr>
+        </table>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+        <table class="entrytest-table">
+            <tr><th>Session</th><th>Start Month</th></tr>
+
+            <tr><td>Fall Intake</td><td>August / September</td></tr>
+            <tr><td>Spring Intake</td><td>Limited programs</td></tr>
+        </table>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Islamia College University Peshawar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Islamia College University Peshawar</h1>
+
+    <button class="fav-btn"
+        data-name="Islamia College University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>University Road, Peshawar, Khyber Pakhtunkhwa</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            Islamia College University is one of the oldest and most prestigious public
+            institutions in Pakistan. It has historical importance and offers strong programs
+            in arts, sciences, and computer science. It is well known for its academic
+            discipline and low fee structure.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public University (Low Fee, Moderate Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 50%–60% in Intermediate<br>
+            ✔ Entry test required for most programs<br>
+            ✔ Merit range: 55%–70% depending on program
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            English + Mathematics + General Knowledge + Subject-based MCQs
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+                <th>Total Degree Fee</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>30,000 – 45,000 PKR</td>
+                <td>240,000 – 360,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Information Technology</td>
+                <td>25,000 – 40,000 PKR</td>
+                <td>200,000 – 320,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCIENCE -->
+    <div class="detail-box">
+        <h3>🔬 Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+            </tr>
+
+            <tr>
+                <td>BS Physics</td>
+                <td>25,000 – 35,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Chemistry</td>
+                <td>25,000 – 35,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Mathematics</td>
+                <td>25,000 – 35,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ARTS -->
+    <div class="detail-box">
+        <h3>📖 Arts & Social Sciences</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+            </tr>
+
+            <tr>
+                <td>BA / BS English</td>
+                <td>25,000 – 40,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Political Science</td>
+                <td>25,000 – 40,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit-Based</td>
+                <td>Fee discount for top students</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based</td>
+                <td>Financial assistance available</td>
+            </tr>
+
+            <tr>
+                <td>Government Support</td>
+                <td>KP and HEC scholarships</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Limited hostel facilities available for students, especially from outside Peshawar.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 8,000 – 15,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Month</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>Limited Programs</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual University of Pakistan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Virtual University of Pakistan (VU)</h1>
+
+    <button class="fav-btn"
+        data-name="Virtual University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Headquarters</h3>
+        <p>Islamabad (Online Learning System across Pakistan)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            Virtual University is Pakistan’s first fully online university. It provides
+            distance learning through video lectures, online exams, and digital learning
+            platforms. Students can study from anywhere in Pakistan without attending campus.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector Online University (Distance Learning)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 45%–50% in Intermediate<br>
+            ✔ No entry test for most programs<br>
+            ✔ Direct admission based on academic record
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💻 Learning System</h3>
+        <p>
+            ✔ Online video lectures<br>
+            ✔ LMS (Learning Management System)<br>
+            ✔ Midterm + Final exams at designated centers<br>
+            ✔ Assignments + quizzes online
+        </p>
+    </div>
+
+    <!-- COMPUTER SCIENCE -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Credit Hour</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>1,500 – 2,000 PKR</td>
+                <td>250,000 – 350,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>1,600 – 2,100 PKR</td>
+                <td>270,000 – 380,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Information Technology</td>
+                <td>1,400 – 1,900 PKR</td>
+                <td>230,000 – 320,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Data Science</td>
+                <td>1,700 – 2,200 PKR</td>
+                <td>280,000 – 400,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Credit Hour</th>
+                <th>Total Cost</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>1,300 – 1,800 PKR</td>
+                <td>220,000 – 300,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>1,300 – 1,800 PKR</td>
+                <td>220,000 – 300,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- OTHER PROGRAMS -->
+    <div class="detail-box">
+        <h3>📖 Other Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Total Cost</th>
+            </tr>
+
+            <tr>
+                <td>Mass Communication</td>
+                <td>200,000 – 280,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Education</td>
+                <td>180,000 – 250,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit-Based</td>
+                <td>Fee reduction for high GPA students</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based</td>
+                <td>Financial assistance programs</td>
+            </tr>
+
+            <tr>
+                <td>Government Support</td>
+                <td>HEC need-based scholarships</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- EXAMS -->
+    <div class="detail-box">
+        <h3>🧪 Exam System</h3>
+        <p>
+            ✔ Midterm exams at VU centers<br>
+            ✔ Final exams at designated campuses<br>
+            ✔ Online quizzes and assignments throughout semester
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Time</th>
+            </tr>
+
+            <tr>
+                <td>Spring</td>
+                <td>February</td>
+            </tr>
+
+            <tr>
+                <td>Fall</td>
+                <td>August – September</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

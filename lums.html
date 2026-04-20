@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LUMS - Lahore University of Management Sciences</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Lahore University of Management Sciences (LUMS)</h1>
+
+    <button class="fav-btn"
+        data-name="LUMS"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Lahore, Punjab, Pakistan (DHA Phase 5 Campus)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About LUMS</h3>
+        <p>
+            Lahore University of Management Sciences (LUMS) is one of the most prestigious private universities in Pakistan.
+            It is internationally recognized for excellence in business, computer science, engineering, law, and social sciences.
+            LUMS focuses on research-based education, critical thinking, and leadership development.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private Research University (Highly Competitive, Top Ranked in Pakistan)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            Admission to LUMS is highly competitive.
+            Students must have strong academic performance in O/A Levels or Intermediate.
+            Admission is based on:
+            <br>✔ Academic record
+            <br>✔ LCAT or SAT score
+            <br>✔ Personal statement & recommendations
+            <br>✔ Interview (in some cases)
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test / Requirements</h3>
+        <p>
+            LUMS requires one of the following:
+            <br>✔ LCAT (LUMS Common Admission Test)
+            <br>✔ SAT (alternative for some applicants)
+            <br><br>
+            The test includes:
+            <br>• English comprehension
+            <br>• Analytical reasoning
+            <br>• Advanced mathematics (depending on program)
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure (Approx.)</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee per Semester</th>
+                <th>Annual Cost</th>
+            </tr>
+
+            <tr>
+                <td>BBA / Management Sciences</td>
+                <td>650,000 – 750,000 PKR</td>
+                <td>1.3 – 1.5 million PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>700,000 – 800,000 PKR</td>
+                <td>1.4 – 1.6 million PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Electrical Engineering</td>
+                <td>700,000 – 850,000 PKR</td>
+                <td>1.4 – 1.7 million PKR</td>
+            </tr>
+
+            <tr>
+                <td>BA Social Sciences / Humanities</td>
+                <td>600,000 – 700,000 PKR</td>
+                <td>1.2 – 1.4 million PKR</td>
+            </tr>
+
+            <tr>
+                <td>LLB (Law School)</td>
+                <td>750,000 – 900,000 PKR</td>
+                <td>1.5 – 1.8 million PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Scholarships & Financial Aid</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Criteria</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Need-Based Financial Aid</td>
+                <td>Financial background evaluation</td>
+                <td>Up to 100% tuition coverage</td>
+            </tr>
+
+            <tr>
+                <td>Merit Scholarship</td>
+                <td>Top academic performance</td>
+                <td>Partial fee reduction</td>
+            </tr>
+
+            <tr>
+                <td>NOP Program</td>
+                <td>High achievers from low-income families</td>
+                <td>Full funding support</td>
+            </tr>
+
+            <tr>
+                <td>External Scholarships</td>
+                <td>Through donor organizations</td>
+                <td>Partial / full coverage</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p style="color:#00ffcc; font-weight:bold;">
+            ⚠️ Limited on-campus hostel facility available
+        </p>
+        <p>
+            LUMS provides limited residence halls with priority for out-of-city students.
+            Hostel charges vary from 70,000 – 95,000 PKR per semester depending on room type.
+            Food is not included and students use campus cafeterias.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏛️ Campus Facilities</h3>
+        <p>
+            LUMS has one of the most modern campuses in Pakistan including:
+            <br>✔ State-of-the-art library
+            <br>✔ Research labs
+            <br>✔ Sports complex
+            <br>✔ Student societies
+            <br>✔ International exchange programs
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📊 Summary</h3>
+        <p>
+            LUMS is Pakistan’s top private university known for academic excellence, competitive admission,
+            and strong global recognition. It is ideal for students aiming for high-level careers in business,
+            technology, law, and research fields.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

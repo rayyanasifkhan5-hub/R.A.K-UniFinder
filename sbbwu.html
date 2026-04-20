@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SBBWU Peshawar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>Shaheed Benazir Bhutto Women University Peshawar</h1>
+
+    <button class="fav-btn"
+        data-name="SBBWU"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Charsadda Road, Larama, Peshawar</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            SBBWU is the first women-only public university in Khyber Pakhtunkhwa.
+            It focuses on empowering female students through education in sciences,
+            arts, business, and computer science. It offers affordable education
+            with government support.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Women University (Low Fee, Moderate Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 45%–60% in Intermediate<br>
+            ✔ Entry test for some programs<br>
+            ✔ Merit range: 50%–70%
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            English + Math + General Science + Analytical Reasoning
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+                <th>Approx Total</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>40,000 – 55,000 PKR</td>
+                <td>320,000 – 440,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Information Technology</td>
+                <td>35,000 – 50,000 PKR</td>
+                <td>280,000 – 400,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>45,000 – 60,000 PKR</td>
+                <td>360,000 – 480,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCIENCE -->
+    <div class="detail-box">
+        <h3>🔬 Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+            </tr>
+
+            <tr>
+                <td>BS Physics</td>
+                <td>30,000 – 45,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Chemistry</td>
+                <td>30,000 – 45,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Botany / Zoology</td>
+                <td>30,000 – 45,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business & Social Sciences</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Fee (Per Semester)</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>45,000 – 60,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Economics</td>
+                <td>35,000 – 50,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Psychology</td>
+                <td>35,000 – 50,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit-Based</td>
+                <td>Fee discount for top students</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based</td>
+                <td>Financial assistance</td>
+            </tr>
+
+            <tr>
+                <td>Government Scholarships</td>
+                <td>HEC / KP support programs</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Hostel facilities are available only for female students with limited seats.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 8,000 – 15,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Month</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>Limited Programs</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

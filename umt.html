@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UMT Lahore - University of Management and Technology</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K uniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students explore universities, compare programs,
+                    and understand admissions easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Management and Technology (UMT), Lahore</h1>
+
+    <button class="fav-btn"
+        data-name="UMT Lahore"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Johar Town, Lahore, Punjab, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            UMT is a private chartered university offering modern education in engineering,
+            computer science, business, law, health sciences, social sciences, arts, design,
+            and emerging technologies. It focuses on industry-based learning and research.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (HEC Recognized, Chartered by Government of Punjab)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Requirement</h3>
+        <p>
+            ✔ Minimum 50%–60% marks in Intermediate / A-Levels equivalent<br>
+            ✔ Entry test required for most programs<br>
+            ✔ Some programs require interview (Design, Architecture, Aviation)
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            English + Math + Analytical Reasoning + General Knowledge
+        </p>
+    </div>
+
+    <!-- ================= COMPUTING ================= -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BS Computer Science</td><td>200,000 – 240,000 PKR</td></tr>
+            <tr><td>Software Engineering</td><td>200,000 – 250,000 PKR</td></tr>
+            <tr><td>Artificial Intelligence</td><td>190,000 – 230,000 PKR</td></tr>
+            <tr><td>Cyber Security</td><td>180,000 – 220,000 PKR</td></tr>
+            <tr><td>Data Science</td><td>180,000 – 220,000 PKR</td></tr>
+            <tr><td>Information Technology</td><td>170,000 – 210,000 PKR</td></tr>
+            <tr><td>Blockchain Technology</td><td>170,000 – 210,000 PKR</td></tr>
+            <tr><td>Gaming & Immersive Media</td><td>170,000 – 210,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= ENGINEERING ================= -->
+    <div class="detail-box">
+        <h3>⚙️ Engineering Fields</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>Electrical Engineering</td><td>220,000 – 260,000 PKR</td></tr>
+            <tr><td>Mechanical Engineering</td><td>230,000 – 270,000 PKR</td></tr>
+            <tr><td>Civil Engineering</td><td>230,000 – 270,000 PKR</td></tr>
+            <tr><td>Computer Engineering</td><td>190,000 – 230,000 PKR</td></tr>
+            <tr><td>Robotics & AI Systems</td><td>180,000 – 220,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= BUSINESS ================= -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BBA</td><td>200,000 – 240,000 PKR</td></tr>
+            <tr><td>Accounting & Finance</td><td>180,000 – 220,000 PKR</td></tr>
+            <tr><td>Economics</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>Management & Technology</td><td>150,000 – 190,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= LAW ================= -->
+    <div class="detail-box">
+        <h3>⚖️ Law</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>LLB</td><td>250,000 – 300,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= HEALTH ================= -->
+    <div class="detail-box">
+        <h3>🏥 Health Sciences</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>DPT (Physical Therapy)</td><td>190,000 – 230,000 PKR</td></tr>
+            <tr><td>Medical Lab Technology</td><td>160,000 – 200,000 PKR</td></tr>
+            <tr><td>Optometry</td><td>160,000 – 200,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= ARTS & DESIGN ================= -->
+    <div class="detail-box">
+        <h3>🎨 Arts, Design & Social Sciences</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BS Visual Communication Design</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>Fine Arts</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>English Literature</td><td>130,000 – 170,000 PKR</td></tr>
+            <tr><td>International Relations</td><td>130,000 – 170,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= AVIATION ================= -->
+    <div class="detail-box">
+    <h3>✈️ Aviation Fee Structure (UMT)</h3>
+
+    <table class="entrytest-table">
+        <tr>
+            <th>Program</th>
+            <th>Duration</th>
+            <th>Per Semester Fee</th>
+        </tr>
+
+        <tr>
+            <td>BS Aviation Management</td>
+            <td>4 Years</td>
+            <td>90,000 – 120,000 PKR</td>
+        </tr>
+
+        <tr>
+            <td>BS Professional Pilot (APP)</td>
+            <td>4 Years</td>
+            <td>90,000 – 120,000 PKR</td>
+        </tr>
+
+        <tr>
+            <td>BS Aircraft Maintenance Engineering Technology</td>
+            <td>4 Years</td>
+            <td>80,000 – 110,000 PKR</td>
+        </tr>
+
+        <tr>
+            <td>ADP Aircraft Maintenance Engineering</td>
+            <td>2 Years</td>
+            <td>60,000 – 75,000 PKR</td>
+        </tr>
+
+        <tr>
+            <td>ADP Aviation Business</td>
+            <td>2 Years</td>
+            <td>60,000 – 75,000 PKR</td>
+        </tr>
+
+        <tr>
+            <td>ADP Flight Operations</td>
+            <td>2 Years</td>
+            <td>60,000 – 75,000 PKR</td>
+        </tr>
+    </table>
+
+    <p style="color:#00ffcc; font-weight:bold;">
+        ⚠ Note: These programs focus on aviation management and technical studies. Pilot license training cost is separate and not included in university fee.
+    </p>
+    </div>
+
+    <!-- ================= HOSTEL ================= -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            UMT provides separate hostels for boys and girls with secure environment.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 25,000 – 40,000 PKR per month
+        </p>
+    </div>
+
+    <!-- ================= SCHOLARSHIPS ================= -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr><th>Type</th><th>Benefit</th></tr>
+
+            <tr><td>Merit Scholarship</td><td>10% – 100% discount</td></tr>
+            <tr><td>Need-Based Aid</td><td>Partial or full support</td></tr>
+            <tr><td>High Achievers</td><td>Large fee reduction</td></tr>
+            <tr><td>Sports Scholarship</td><td>Fee concession</td></tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            UMT is a large private university offering almost every field:
+            CS, Engineering, Business, Law, Health, Arts, Design and more.
+            It is best for students who want flexible admission and modern education.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

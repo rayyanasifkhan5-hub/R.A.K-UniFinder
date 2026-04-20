@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University of Balochistan Quetta</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Balochistan (UOB)</h1>
+
+    <button class="fav-btn"
+        data-name="University of Balochistan"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Samungli Road, Quetta, Balochistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            The University of Balochistan is the oldest and largest public sector university
+            in the province. It offers a wide range of programs in sciences, arts, law,
+            computer science, and social sciences. It is known for its affordability and
+            accessibility for local students.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public Sector University (Very Low Fee)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 45%–60% in Intermediate<br>
+            ✔ Entry test required for selected programs<br>
+            ✔ Merit range: 50%–70% depending on department
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test Pattern</h3>
+        <p>
+            English + Mathematics + General Knowledge + Subject-based MCQs
+        </p>
+    </div>
+
+    <!-- COMPUTER SCIENCE -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>25,000 – 45,000 PKR</td>
+                <td>200,000 – 350,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Information Technology</td>
+                <td>20,000 – 40,000 PKR</td>
+                <td>180,000 – 320,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>30,000 – 50,000 PKR</td>
+                <td>250,000 – 400,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCIENCES -->
+    <div class="detail-box">
+        <h3>🔬 Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BS Physics</td>
+                <td>15,000 – 30,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Chemistry</td>
+                <td>15,000 – 30,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Mathematics</td>
+                <td>15,000 – 30,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ARTS -->
+    <div class="detail-box">
+        <h3>📖 Arts & Social Sciences</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BA / BS English</td>
+                <td>15,000 – 30,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Political Science</td>
+                <td>15,000 – 30,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Sociology</td>
+                <td>15,000 – 30,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LAW -->
+    <div class="detail-box">
+        <h3>⚖️ Law Program</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <td>LLB</td>
+                <td>25,000 – 45,000 PKR per semester</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr>
+                <td>Merit-Based</td>
+                <td>Fee discount for top students</td>
+            </tr>
+
+            <tr>
+                <td>Need-Based</td>
+                <td>Financial support for deserving students</td>
+            </tr>
+
+            <tr>
+                <td>Government Scholarships</td>
+                <td>HEC + Balochistan govt aid</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel Facilities</h3>
+        <p>
+            Limited hostel facilities available for male and female students.
+            Most students use nearby private hostels.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 6,000 – 15,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Admission Sessions</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Session</th>
+                <th>Start Time</th>
+            </tr>
+
+            <tr>
+                <td>Fall Intake</td>
+                <td>September</td>
+            </tr>
+
+            <tr>
+                <td>Spring Intake</td>
+                <td>Limited programs</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<html>
+<head>
+    <title>SZABIST Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+<div class="nav-space"></div>
+<div class="details-container">
+
+
+    <h1>SZABIST University</h1>
+    <button class="fav-btn" 
+        data-name="SZABIST University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+    <div class="detail-box">
+        <h3>📍 Location   </h3>
+        <p>Islamabad</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure   </h3>
+        <ul class="fastfeelist">
+            <p>    </p>
+            <li>Fees of SZABIST University</li>
+            <table class="fastfee">
+                <tr>
+                    <th>Program</th>
+                    <th>Avg Sem. Tuition</th>
+                    <th>Misc. Charges</th>
+                    <th>Total(1st Sem)</th>
+                </tr>
+
+                <tr>
+                    <td>BS Computer Science</td>
+                    <td>Rs. 128,000</td>
+                    <td>Rs. 9,500</td>
+                    <td>Rs. 177,650</td>
+                </tr>
+
+                <tr>
+                    <td>BS Software Engineering</td>
+                    <td>Rs. 112,000</td>
+                    <td>Rs. 9,500</td>
+                    <td>Rs. 161,650</td>
+                </tr>
+
+                <tr>
+                    <td>BS Artificial Intelligence</td>
+                    <td>Rs. 128,000</td>
+                    <td>Rs. 9,500</td>
+                    <td>Rs. 177,650</td>
+                </tr>
+
+                <tr>
+                    <td>BBA/BS Business Analytics</td>
+                    <td>Rs. 126,000</td>
+                    <td>Rs. 8,500</td>
+                    <td>Rs. 174,650</td>
+                </tr>
+
+                <tr>
+                    <td>BS Accounting & Finance</td>
+                    <td>Rs. 126,000</td>
+                    <td>Rs. 8,500</td>
+                    <td>Rs. 174,650</td>
+                </tr>
+            </table>
+           
+        </ul>
+
+        <ul class="airsemfee">
+            <table class="airsemfee-table">
+                <tr>
+                    <th>Category</th>
+                    <th>Fee (PKR)</th>
+                    <th>Nature</th>
+                </tr>
+
+                <tr>
+                    <td>Admission Fee</td>
+                    <td>Rs. 25,000</td>
+                    <td>Non-refundable</td>
+                </tr>
+
+                <tr>
+                    <td>Security Deposit</td>
+                    <td>Rs. 15,000</td>
+                    <td>Refundable upon completion</td>
+                </tr>
+
+                <tr>
+                    <td>Total Admission Cost</td>
+                    <td>Rs. 40,150</td>
+                    <td>-</td>
+                </tr>
+            </table>
+        </ul>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <li>Based on SZABIST University Entrance Test</li>
+        <li><strong>Minimum marks required in Fsc/A-level to qualify for the merit list</strong></li>
+        <table class="air-accepted-test">
+            
+            <tr>
+                <th>Program Category</th>
+                <th>Minimum Marks</th>
+            </tr>
+
+            <tr>
+                <td>CS/SE/AI</td>
+                <td>50%</td>
+            </tr>
+
+            <tr>
+                <td>BBA/Accounting & Finance/Business Analytics</td>
+                <td>50%</td>
+            </tr>
+
+            <tr>
+                <td>Earth & Environmental Sciences</td>
+                <td>45%</td>
+            </tr>
+        </table>
+        <li><strong>Safe Estimated Merit</strong></li>
+        <table class="comsatsweightage">
+            <tr>
+                <th>Programs</th>
+                <th>Target Test Score(Out of 100)</th>
+                <th>Target Interview Score</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>70+</td>
+                <td>15/20</td>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>65+</td>
+                <td>15/20</td>
+            </tr>
+
+            <tr>
+                <td>BBA/Business Analytics</td>
+                <td>60+</td>
+                <td>14/20</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>55+</td>
+                <td>12/20</td>
+            </tr>
+
+            <tr>
+                <td>Media/Social Sciences</td>
+                <td>50+</td>
+                <td>12/20</td>
+            </tr>
+
+        </table>
+        <li><strong>Merit Weightage Formula</strong></li>
+        <table class="weightage-air">
+            <tr>
+                <th>Component</th>
+                <th>Weightage</th>
+            </tr>
+
+            <tr>
+                <td>Entrance Test Score</td>
+                <td>50%</td>
+            </tr>
+
+            <tr>
+                <td>Interview</td>
+                <td>20%</td>
+            </tr>
+
+            <tr>
+                <td>HSSC/Intermediate</td>
+                <td>20%</td>
+            </tr>
+
+            <tr>
+                <td>SSC/Matric</td>
+                <td>10%</td>
+            </tr>
+        </table>
+    </div>
+
+    
+    <div class="detail-box">
+        <h3>📝 Entry Test</h3>
+        <li><strong>SZABIST University Admission Test Pattern</strong></li>
+        <table class="test-pattern-for-fintech">
+            <tr>
+                <th>Subject Category</th>
+                <th>CS</th>
+                <th>Business</th>
+                <th>SZABIST(All Undergraduate)</th>
+            </tr>
+
+            <tr>
+                <td>English/Verbal</td>
+                <td>30%</td>
+                <td>50%</td>
+                <td>30%</td>
+
+            </tr>
+                <td>Mathematics</td>
+                <td>30%</td>
+                <td>15%</td>
+                <td>20%</td>
+            <tr>
+                <td>Analytical Reasoning</td>
+                <td>15%</td>
+                <td>15%</td>
+                <td>20%</td>
+            </tr>
+
+            <tr>
+                <td>Physics</td>
+                <td>10%</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>General Knowledge</td>
+                <td>-</td>
+                <td>20%</td>
+                <td>30%</td>
+            </tr>
+
+            <tr>
+                <td>Total Qns</td>
+                <td>100 MCQs</td>
+                <td>100 MCQs</td>
+                <td>100 MCQs</td>
+            </tr>
+
+            <tr>
+                <td>Test Duration</td>
+                <td>120 Minutes</td>
+                <td>120 Minutes</td>
+                <td>90 Minutes</td>
+            </tr>
+        </table>
+       
+    </div> 
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>Admissions Sessions</h3>
+        <li>Fall Semester</li>
+        <li>Spring Semester</li>
+        <table class="Bahria-admission-session">
+            <tr>
+                <th>Feature</th>
+                <th>Fall Session(Starts Sept)</th>
+                <th>Spring Session(Starts Feb)</th>
+            </tr>
+
+            <tr>
+                <td>Availabilty</td>
+                <td>All programs are open</td>
+                <td>Selection is limited(Typically BSCS, BBA)</td>
+            </tr>
+
+            <tr>
+                <td>Admissions Open</td>
+                <td>January/February(Round 1), May/June(Round 2)</td>
+                <td>October/November</td>
+            </tr>
+
+            <tr>
+                <td>Classes</td>
+                <td>September</td>
+                <td>February</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

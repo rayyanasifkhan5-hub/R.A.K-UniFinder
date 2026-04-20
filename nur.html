@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sarhad University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+<div class="details-container">
+
+    <h1>Nur International University (NIU)</h1>
+
+    <button class="fav-btn" data-name="Nur International University" onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Raiwind Road, Lahore, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            Nur International University is a relatively new private university in Lahore,
+            focusing on healthcare sciences, IT, and business education. It offers a modern
+            learning environment with emphasis on practical skills and industry exposure.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (Low to Moderate Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Requirement</h3>
+        <p>
+            ✔ Minimum 50% in Intermediate<br>
+            ✔ Entry test or interview (program dependent)<br>
+            ✔ Merit is relatively flexible
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test</h3>
+        <p>
+            Basic English + Math + General Knowledge
+        </p>
+    </div>
+
+    <!-- COMPUTING -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BS Computer Science</td><td>100,000 – 140,000 PKR</td></tr>
+            <tr><td>Software Engineering</td><td>110,000 – 150,000 PKR</td></tr>
+            <tr><td>Information Technology</td><td>90,000 – 130,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- HEALTH SCIENCES -->
+    <div class="detail-box">
+        <h3>🩺 Health Sciences</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>Doctor of Pharmacy (Pharm-D)</td><td>180,000 – 220,000 PKR</td></tr>
+            <tr><td>BS Medical Lab Technology</td><td>120,000 – 160,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+        <table class="entrytest-table">
+            <tr><th>Program</th><th>Per Semester Fee</th></tr>
+
+            <tr><td>BBA</td><td>90,000 – 130,000 PKR</td></tr>
+            <tr><td>BS Accounting & Finance</td><td>100,000 – 140,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Hostel and transport facilities available for students.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 10,000 – 22,000 PKR per month
+        </p>
+    </div>
+
+    <!-- SCHOLARSHIPS -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr><th>Type</th><th>Benefit</th></tr>
+
+            <tr><td>Merit-Based</td><td>Up to 50% fee waiver</td></tr>
+            <tr><td>Need-Based</td><td>Financial assistance available</td></tr>
+        </table>
+    </div>
+
+    <!-- SESSION -->
+    <div class="detail-box">
+        <h3>📅 Sessions</h3>
+        <table class="entrytest-table">
+            <tr><th>Session</th><th>Start Month</th></tr>
+
+            <tr><td>Fall Intake</td><td>September / October</td></tr>
+            <tr><td>Spring Intake</td><td>February / March</td></tr>
+        </table>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

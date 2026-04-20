@@ -1,0 +1,235 @@
+<html>
+<head>
+    <title>GIKI Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>GIKI University</h1>
+
+    <button class="fav-btn" 
+        data-name="GIKI University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Topi, Swabi</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure</h3>
+
+        <table class="fastfee">
+            <tr>
+                <th>Category</th>
+                <th>Fee (PKR)</th>
+                <th>Nature</th>
+            </tr>
+
+            <tr>
+                <td>Admission Fee</td>
+                <td>Rs. 50,000</td>
+                <td>Non-Refundable</td>
+            </tr>
+
+            <tr>
+                <td>Security Deposit</td>
+                <td>Rs. 100,000</td>
+                <td>Refundable</td>
+            </tr>
+
+            <tr>
+                <td>Hostel Charges (per semester)</td>
+                <td>Rs. 55,000</td>
+                <td>Payable each semester</td>
+            </tr>
+
+            <tr>
+                <td>Total Initial Payment</td>
+                <td>Approx. 205,000</td>
+                <td>-</td>
+            </tr>
+        </table>
+
+        <table class="airsemfee-table">
+            <tr>
+                <th>Program</th>
+                <th>Estimated Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>Rs. 270,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Artificial Intelligence</td>
+                <td>Rs. 270,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>Rs. 270,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Electrical Engineering</td>
+                <td>Rs. 275,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Mechanical Engineering</td>
+                <td>Rs. 275,000</td>
+            </tr>
+
+            <tr>
+                <td>BS Engineering Sciences</td>
+                <td>Rs. 265,000</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+
+        <p>Admission is based on GIKI Entry Test</p>
+        <p>Minimum <strong>60%</strong> in FSc/A-Level</p>
+
+        <table class="air-accepted-test">
+            <tr>
+                <th>Program Category</th>
+                <th>Accepted Tests</th>
+            </tr>
+
+            <tr>
+                <td>Engineering & Computing</td>
+                <td>GIKI Test, SAT (limited seats)</td>
+            </tr>
+        </table>
+
+        <table class="comsatsweightage">
+            <tr>
+                <th>Program</th>
+                <th>Closing Merit (Approx)</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>85%+</td>
+            </tr>
+
+            <tr>
+                <td>BS AI</td>
+                <td>83%+</td>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>84%+</td>
+            </tr>
+
+            <tr>
+                <td>Engineering Fields</td>
+                <td>75% - 82%</td>
+            </tr>
+        </table>
+
+        <table class="weightage-air">
+            <tr>
+                <th>Matric</th>
+                <th>Intermediate</th>
+                <th>Entry Test</th>
+            </tr>
+
+            <tr>
+                <td>10%</td>
+                <td>40%</td>
+                <td>50%</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+        <h3>📝 Entry Test</h3>
+
+        <table class="test-pattern-for-fintech">
+            <tr>
+                <th>Section</th>
+                <th>Topics</th>
+            </tr>
+
+            <tr>
+                <td>Mathematics</td>
+                <td>Algebra, Calculus, Trigonometry</td>
+            </tr>
+
+            <tr>
+                <td>Physics</td>
+                <td>Mechanics, Electricity, Waves</td>
+            </tr>
+
+            <tr>
+                <td>English</td>
+                <td>Grammar, Vocabulary</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="detail-box">
+    <h3>🎓 Scholarships & Financial Aid</h3>
+
+    <ul>
+        <li><strong>Merit-Based Scholarships:</strong> Awarded to top students based on entry test performance.</li>
+        
+        <li><strong>Need-Based Financial Aid:</strong> Available for students with financial difficulties (partial to full fee coverage).</li>
+        
+        <li><strong>Kinship Discount:</strong> Fee reduction for siblings studying at GIKI.</li>
+        
+        <li><strong>Alumni Support Fund:</strong> Sponsored assistance for deserving students.</li>
+        
+        <li><strong>External Scholarships:</strong> Opportunities through organizations like HEC and private donors.</li>
+    </ul>
+
+    <p><strong>Note:</strong> Scholarships are limited and awarded on a competitive basis.</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

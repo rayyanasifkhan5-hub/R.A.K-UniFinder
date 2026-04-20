@@ -1,0 +1,242 @@
+<html>
+<head>
+    <title>Fast Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="ai-advisor.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+<div class="nav-space"></div>
+<div class="details-container">
+
+
+    <h1>FAST</h1>
+    <button class="fav-btn" 
+        data-name="Fast University"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+    <div class="detail-box">
+        <h3>📍 Location   </h3>
+        <p>Islamabad/Lahore/Peshawar</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>💰 Fee Structure   </h3>
+        <ul class="fastfeelist">
+            <li>Admission Processing Fee: Rs. 30,000 (Non-Refundable)</li>
+            <li>Security Deposit: Rs. 30,000 (Refundable upon completion of degree)</li>
+            <li>Total initial One-Time Cost: 50,000</li>
+            <table class="fastfee">
+                <tr>
+                    <th>Program Category</th>
+                    <th>Specific Fields</th>
+                    <th>Est. Semester Fee</th>
+                </tr>
+
+                <tr>
+                    <td>Computing</td>
+                    <td>Computer Science, Software Engineering, AI, Cyber-Security, Data Science</td>
+                    <td>Rs. 189,000 - 200,500</td>
+                </tr>
+
+                <tr>
+                    <td>Engineering</td>
+                    <td>Electrical, Mechanical, Civil Engineering</td>
+                    <td>200,500</td>
+                </tr>
+
+                <tr>
+                    <td>Business</td>
+                    <td>Accounting & Finance, Business Analatics, Finantial Technology(FinTech), BBA</td>
+                    <td>167,500 - 200,500</td>
+                </tr>
+            </table>
+           
+        </ul>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>Based on Fast Entry Test, NTS-NAT, SAT</p>
+        <p> Minimum <strong>60%</strong> in Fsc/A-Level for Admission</p>
+        <p></p>
+        <table class="fastadmission-table">
+            <tr>
+                <th>NTS-NAT Marks</th>
+                <th>Fields you can get in</th>
+            </tr>
+
+            <tr>
+                <td>88-95+</td>
+                <td>Computer Science</td>
+            </tr>
+
+            <tr>
+                <td>85-90+</td>
+                <td>AI, Cybersecurity, Data Science</td>
+            </tr>
+
+            <tr>
+                <td>75-82</td>
+                <td>Electrical, Mechanical Engineering</td>
+            </tr>
+
+            <tr>
+                <td>60-70</td>
+                <td>Accounting & Finance, BBA</td>
+            </tr>
+            
+            <tr>
+                <td>75-80</td>
+                <td>FinTech</td>
+            </tr>
+
+            <tr>
+                <td>65-75</td>
+                <td>Civil Engineering</td>
+            </tr>
+        </table>
+    </div>
+
+    
+    <div class="detail-box">
+        <h3>📝 Entry Test</h3>
+        <li><strong>Test Pattern</strong></li>
+        <table class="test-pattern-for-fintech">
+            <tr>
+                <th>Section for Fintech</th>
+                <th>Weightage</th>
+            </tr>
+
+            <tr>
+                <td>1. Basic Math</td>
+                <td>50%</td>
+            </tr>
+
+            <tr>
+                <td>2. Analytical Skill/IQ</td>
+                <td>25%</td>
+            </tr>
+
+            <tr>
+                <td>3. English</td>
+                <td>10%</td>
+            </tr>
+
+            <tr>
+                <td>4. Essay Writing</td>
+                <td>15%</td>
+            </tr>
+        </table>
+        <p><strong>Total Qns 100</strong></p>
+        <p> </p>
+        <table class="testpattern-eng">
+            <tr>
+                <th>Section For Eng/Cs</th>
+                <th>Number of Qns</th>
+                <th>Weightage</th>
+            </tr>
+
+            <tr>
+                <td>Advanced Mathematics</td>
+                <td>50 MCQs</td>
+                <td>50%</td>
+            </tr>
+
+            <tr>
+                <td>Physics</td>
+                <td>30 MCQs</td>
+                <td>30%</td>
+            </tr>
+
+            <tr>
+                <td>English</td>
+                <td>10 MCQs</td>
+                <td>10%</td>
+            </tr>
+
+            <tr>
+                <td>Analytical Skills/IQ</td>
+                <td>10 MCQs</td>
+                <td>10%</td>
+            </tr>
+        </table>
+        <p><strong>Time Duration:</strong> 120 Minutes</p>
+        <p><strong>Negative Marking:</strong> +1 for every correct answer, -0.25 for every incorrect ans</p>
+        <table class="entrytest-table">
+            <tr>
+                <th>Fields</th>
+                <th>Safe Target Score(NU)</th>
+            </tr>
+
+            <tr>
+                <td>1. Cybersecurity</td>
+                <td>72 - 78+</td>
+            </tr>
+
+            <tr>
+                <td>2. Civil Engineering</td>
+                <td>50-55+</td>
+            </tr>
+
+            <tr>
+                <td>3. Computer Science</td>
+                <td>72-78+</td>
+            </tr>
+
+            <tr>
+                <td>4. Electrical Engineering</td>
+                <td>60-68+</td>
+            </tr>
+
+            <tr>
+                <td>5. Mechanical Engineering</td>
+                <td>60-68+</td>
+            </tr>
+
+            <tr>
+                <td>6. Software Engineering</td>
+                <td>70-75+</td>
+            </tr>
+
+            <tr>
+                <td>7. FinTech</td>
+                <td>55-62+</td>
+            </tr>
+        </table>
+    </div> 
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University of Rawalpindi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students find universities in Pakistan,
+                    compare merit, fees, and admission criteria easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Rawalpindi</h1>
+
+    <button class="fav-btn"
+        data-name="University of Rawalpindi"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Rawalpindi (Punjab, Pakistan)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About the University</h3>
+        <p>
+            The University of Rawalpindi is a public sector institution offering programs
+            in computer science, business studies, social sciences, and natural sciences.
+            It is known for affordable education and moderate merit requirements.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Public University (Moderate Merit)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Criteria</h3>
+        <p>
+            ✔ Minimum 50%–60% Intermediate<br>
+            ✔ Entry test required for CS and Business programs<br>
+            ✔ Merit range: 55%–75%
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🧪 Entry Test Pattern</h3>
+        <p>
+            English + Math + Analytical Reasoning + General Knowledge
+        </p>
+    </div>
+
+    <!-- CS -->
+    <div class="detail-box">
+        <h3>💻 Computer Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+                <th>Total Degree Cost</th>
+            </tr>
+
+            <tr>
+                <td>BS Computer Science</td>
+                <td>45,000 – 70,000 PKR</td>
+                <td>400,000 – 600,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>Software Engineering</td>
+                <td>50,000 – 75,000 PKR</td>
+                <td>450,000 – 650,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BUSINESS -->
+    <div class="detail-box">
+        <h3>💼 Business Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>40,000 – 65,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Accounting & Finance</td>
+                <td>40,000 – 65,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SCIENCE -->
+    <div class="detail-box">
+        <h3>🔬 Science Programs</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <td>BS Physics</td>
+                <td>30,000 – 50,000 PKR</td>
+            </tr>
+
+            <tr>
+                <td>BS Chemistry</td>
+                <td>30,000 – 50,000 PKR</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- HOSTEL -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            Limited hostel facilities available. Most students prefer private hostels.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 12,000 – 22,000 PKR per month
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

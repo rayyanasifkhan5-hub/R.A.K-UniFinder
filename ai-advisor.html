@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>R.A.K UniFinder — AI Advisor</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+  body {
+    background: #0a0a0f;
+    color: #fff;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at 10% 10%, rgba(0,255,204,0.12), transparent 40%),
+      radial-gradient(circle at 90% 80%, rgba(255, 0, 0, 0.12), transparent 40%);
+      /*radial-gradient(circle at 90% 80%, rgba(140,80,255,0.12), transparent 40%);*/
+  }
+
+  /* Navbar */
+  /*.navbar {
+    display:flex; justify-content:space-between; align-items:center;
+    padding: 14px 28px;
+    background: rgba(10,10,15,0.7);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0,255,204,0.15);
+    position: sticky; top:0; z-index: 50;
+  }
+  .navbar .logo { color: #00ffcc; font-weight: bold; font-size: 20px; letter-spacing: .5px; }
+  .navbar nav a {
+    color: #ccc; text-decoration:none; margin-left: 22px; font-size: 14px;
+    transition: color .2s;
+  }
+  .navbar nav a:hover, .navbar nav a.active { color: #00ffcc; }*/
+
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(12, 15, 23,0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(42, 252, 133, 0.1);
+  }
+
+  .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #e6e9f0;
+      text-decoration: none;
+  }
+
+  .logo-icon {
+      color: #2afc85;
+      font-size: 1.8rem;
+
+  }
+
+  .logo-text {
+      background: linear-gradient(90deg, #e6e9f0 0%, #2afc85 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+  }
+
+  nav ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 25px;
+      padding: 0;
+      margin: 0;
+      margin-left: auto;
+  }
+
+  nav ul li {
+      margin-left: 20px;
+      position: relative;
+  }
+  nav ul li a {
+      text-decoration: none;
+      display: block;
+      padding: 10px 15px;
+  }
+  nav a {
+      color: #c2c6d3;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      position: relative;
+      padding: 5px 0;
+  }
+  nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px 20px;
+  }
+  nav a:hover {
+      color: #2afc85;
+  }
+
+  nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #2afc85;
+      transition: width 0.3s ease;
+  }
+
+  nav a:hover::after {
+      width: 100%;
+  }
+
+  .nav-space{
+      height: 80px;
+  }
+
+  .about-menu {
+      position: relative;
+  }
+
+  .about-menu a {
+      display: block;
+  }
+
+  /* hidden box */
+  .about-dropdown {
+      position: absolute;
+      top: 100%;
+      right: 0;
+
+      width: 250px;
+
+      background: #0f172a;
+      color: white;
+
+      padding: 12px;
+      border-radius: 10px;
+
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+
+      display: none;
+
+      z-index: 9999;
+  }
+
+  /* show on hover */
+  .about-menu:hover .about-dropdown {
+      display: block;
+  }
+
+  .about-menu > a:hover {
+      color: #00ff66;
+      text-shadow: 0 0 10px #00ff66,
+                  0 0 20px #00ff66,
+                  0 0 30px #00ff66;
+      transition: 0.3s;
+  }
+
+  .about-dropdown  {
+      color: #7CFF9E;
+      text-shadow:
+          0 0 5px #7CFF9E,
+          0 0 10px #7CFF9E,
+          0 0 20px rgba(124, 255, 158, 0.6);
+  }
+  .particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      z-index: -1;
+      pointer-events: none;
+  }
+
+  /* individual particles */
+  .particles span {
+      position: absolute;
+      bottom: -20px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      animation: floatUp linear infinite;
+      opacity: 0.8;
+  }
+
+  /* green + white colors */
+  .particles span:nth-child(odd) {
+      background: #00ffcc;
+      box-shadow: 0 0 10px #00ff15;
+  }
+
+  .particles span:nth-child(even) {
+      background: white;
+      box-shadow: 0 0 10px white;
+  }
+
+  /* float animation */
+  @keyframes floatUp {
+      0% {
+          transform: translateY(0);
+          opacity: 0;
+      }
+      10% {
+          opacity: 1;
+      }
+      100% {
+          transform: translateY(-110vh);
+          opacity: 0;
+      }
+  }
+
+  /* Layout */
+  .container { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+  .header {
+    text-align:center; margin-bottom: 24px;
+  }
+  .header h1 {
+    font-size: 30px; color: #00ffcc;
+    text-shadow: 0 0 18px rgba(0,255,204,0.4);
+  }
+  .header p { color: rgba(255,255,255,0.6); margin-top: 6px; font-size: 14px; }
+
+  /* Suggested questions */
+  .suggestions {
+    display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px; margin-bottom: 18px;
+  }
+  .suggestions button {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,255,204,0.2);
+    color: #fff; text-align:left;
+    padding: 12px 14px; border-radius: 12px;
+    cursor: pointer; font-size: 13.5px;
+    transition: .2s;
+  }
+  .suggestions button:hover {
+    background: rgba(0,255,204,0.08);
+    border-color: rgba(0,255,204,0.5);
+    transform: translateY(-2px);
+  }
+
+  /* Chat */
+  .chat-window {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(0,255,204,0.15);
+    border-radius: 18px;
+    padding: 18px;
+    min-height: 380px;
+    max-height: 60vh;
+    overflow-y: auto;
+    backdrop-filter: blur(8px);
+  }
+  .msg {
+    display: flex; margin-bottom: 12px;
+    animation: fadeIn .3s ease-out;
+  }
+  .msg.user { justify-content: flex-end; }
+  .bubble {
+    max-width: 85%;
+    padding: 12px 16px;
+    border-radius: 16px;
+    font-size: 14.5px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+  }
+  .msg.user .bubble {
+    background: #00ffcc; color: #000; border-bottom-right-radius: 4px;
+  }
+  .msg.bot .bubble {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-bottom-left-radius: 4px;
+  }
+  .bubble h3 { color:#00ffcc; margin-bottom: 6px; font-size:15px; }
+  .bubble ul { margin: 6px 0 0 18px; }
+  .bubble strong { color:#00ffcc; }
+  .bubble .note {
+    margin-top:10px; padding:8px 10px;
+    background: rgba(255,77,77,0.1);
+    border-left: 3px solid #ff4d4d;
+    border-radius: 6px; font-size: 12.5px;
+  }
+
+  /* Typing dots */
+  .typing { display:inline-block; }
+  .typing span {
+    height:6px; width:6px; margin:0 2px;
+    background:#00ffcc; border-radius:50%;
+    display:inline-block; animation:bounce 1.2s infinite;
+  }
+  .typing span:nth-child(2){ animation-delay:.2s; }
+  .typing span:nth-child(3){ animation-delay:.4s; }
+  @keyframes bounce { 0%,80%,100%{transform:scale(0);} 40%{transform:scale(1);} }
+  @keyframes fadeIn { from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);} }
+
+  /* Input */
+  .chat-input-wrapper {
+    position: sticky; bottom: 0;
+    padding: 14px 0;
+  }
+  .chat-input-box {
+    display:flex; align-items:center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(0,255,204,0.3);
+    border-radius: 50px;
+    padding: 6px 10px;
+    box-shadow: 0 0 15px rgba(0,255,204,0.1);
+    transition: .3s;
+  }
+  .chat-input-box:hover { box-shadow: 0 0 22px rgba(0,255,204,0.25); }
+  .chat-input-box input {
+    flex:1; border:none; outline:none;
+    background:transparent; color:#fff;
+    font-size:15px; padding:10px;
+  }
+  .chat-input-box input::placeholder{ color: rgba(255,255,255,0.5); }
+  .send-btn, .mic-btn {
+    width:40px; height:40px; border-radius:50%; border:none;
+    cursor:pointer; transition:.3s;
+    display:flex; align-items:center; justify-content:center;
+    font-size:16px;
+  }
+  .send-btn { background:#00ffcc; color:#000; }
+  .send-btn:hover { transform:scale(1.1); box-shadow:0 0 10px #00ffcc; }
+  .mic-btn { background:#ff4d4d; color:#fff; margin-left:6px; }
+  .mic-btn:hover { transform:scale(1.1); box-shadow:0 0 10px rgba(255,77,77,0.6); }
+
+  .disclaimer { text-align:center; font-size:11.5px; color:rgba(255,255,255,0.4); margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="about-menu">
+                    <a href="#">About</a>
+
+                    <div class="about-dropdown">
+                        This website helps students find universities in Pakistan,
+                        compare merit, fees, and admission criteria easily.
+                    </div>
+                </li>
+                <li><a href="chatbot.html">AI Advisor</a></li>
+                <li><a href="favorites.html">❤️ Favorites</a></li>
+            </ul>
+    </nav>
+</header>
+<div class="nav-space"></div>
+<div class="details-container">
+
+
+<main class="container">
+  <div class="header">
+    <h1>🤖 UniFinder AI Advisor</h1>
+    <p>Ask about admissions, IBCC equivalence, entry tests &amp; merit scores in Pakistan.</p>
+  </div>
+
+  <div class="suggestions" id="suggestions">
+    <button data-q="nust aggregate">How is NUST aggregate calculated?</button>
+    <button data-q="fast cs merit">What score do I need for FAST CS?</button>
+    <button data-q="ibcc equivalence">Explain IBCC equivalence for A-Levels</button>
+    <button data-q="mdcat">Tell me about MDCAT</button>
+    <button data-q="giki admission">How do I get into GIKI?</button>
+    <button data-q="ecat">What is ECAT and who needs it?</button>
+  </div>
+
+  <div class="chat-window" id="chatWindow">
+    <div class="msg bot">
+      <div class="bubble">
+        Hello 👋 I am your university advisor. Ask me anything about admissions in Pakistan — entry tests, IBCC, merit, fees, or specific universities.
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-input-wrapper">
+    <div class="chat-input-box">
+      <input id="userInput" type="text" placeholder="Type your question…" />
+      <button class="send-btn" id="sendBtn" title="Send">➤</button>
+      <button class="mic-btn" id="micBtn" title="Voice">🎤</button>
+    </div>
+    <p class="disclaimer">Answers are based on commonly known info. Always verify dates &amp; merit on the official university website.</p>
+  </div>
+</main>
+
+<script>
+/* ========= Knowledge base (curated, accurate, Pakistan-focused) ========= */
+const KB = [
+  {
+    keys: ["nust aggregate", "nust merit", "nust formula", "how nust calculates"],
+    title: "NUST Aggregate Formula",
+    html: `
+      <p>NUST uses this aggregate for engineering & CS programs:</p>
+      <ul>
+        <li><strong>NET (NUST Entry Test):</strong> 75%</li>
+        <li><strong>FSc / A-Level (HSSC):</strong> 15%</li>
+        <li><strong>Matric / O-Level (SSC):</strong> 10%</li>
+      </ul>
+      <p>For BS Computer Science, recent closing merit was around <strong>165–175 / 200</strong> (≈ 82–87%). Cyber Security and AI lines tend to close slightly lower than CS but higher than EE.</p>
+      <div class="note">Merit changes every year. Always confirm on <strong>nust.edu.pk</strong>.</div>`
+  },
+  {
+    keys: ["fast cs", "fast nuces cs", "fast merit", "fast computer science", "fast cyber"],
+    title: "FAST-NUCES — CS / SE / Cyber Security",
+    html: `
+      <ul>
+        <li><strong>Entry test:</strong> FAST NU Admission Test (English, Maths, Analytical, IQ).</li>
+        <li><strong>Weightage:</strong> Test 50%, FSc 40%, Matric 10%.</li>
+        <li><strong>Eligibility:</strong> 60% in FSc Pre-Engineering / ICS (Maths) or A-Levels with Maths.</li>
+        <li><strong>Merit (recent):</strong> CS closes around <strong>78–84% aggregate</strong>; SE & AI similar; Cyber Security usually 1–3% lower than CS.</li>
+      </ul>
+      <div class="note">FAST also accepts NTS-NAT-IE / SAT in lieu of its own test for some campuses.</div>`
+  },
+  {
+    keys: ["ibcc", "equivalence", "a-level equivalence", "o-level equivalence", "ibcc formula"],
+    title: "IBCC Equivalence (O & A Levels)",
+    html: `
+      <p>IBCC converts foreign qualifications to Pakistani Matric / FSc marks.</p>
+      <ul>
+        <li><strong>O-Level → Matric:</strong> 8 best subjects (must include English, Maths, 2 Science). Grade scale:
+          A* = 90, A = 85, B = 75, C = 65, D = 55, E = 45.</li>
+        <li><strong>A-Level → FSc:</strong> 3 principal subjects (e.g. Phy, Chem, Maths for Pre-Eng).
+          A* = 90, A = 85, B = 75, C = 65, D = 55, E = 45 of 100.</li>
+        <li><strong>Deduction:</strong> A flat deduction (often around <strong>10 marks total</strong> at A-Level) is applied to balance with Pakistani FSc.</li>
+        <li>Submit results, passport, photos & fee at any IBCC office (Islamabad/Karachi/Lahore/Peshawar/Quetta).</li>
+      </ul>
+      <div class="note">Equivalence is mandatory for admission to Pakistani universities. Apply 4–6 weeks before deadlines.</div>`
+  },
+  {
+    keys: ["mdcat", "medical entry test", "mbbs test", "pmc test", "pmdc test"],
+    title: "MDCAT — Medical & Dental Entry Test",
+    html: `
+      <ul>
+        <li><strong>Conducted by:</strong> Each province (PMC syllabus, ~200 MCQs).</li>
+        <li><strong>Sections:</strong> Biology 68, Chemistry 56, Physics 56, English 18, Logical Reasoning 12.</li>
+        <li><strong>Passing mark:</strong> 55% (private) — 65% (public sector typically required for merit).</li>
+        <li><strong>Public MBBS merit:</strong> Aggregate 88–92%+ for top colleges (King Edward, Nishtar, Allama Iqbal etc.).</li>
+        <li><strong>Aggregate:</strong> Matric 10%, FSc 40%, MDCAT 50%.</li>
+      </ul>
+      <div class="note">MDCAT is mandatory for MBBS/BDS in Pakistan, public or private.</div>`
+  },
+  {
+    keys: ["giki", "ghulam ishaq khan", "giki admission", "giki test"],
+    title: "GIKI Admission",
+    html: `
+      <ul>
+        <li><strong>Test:</strong> GIKI Admission Test (Maths, Physics, English, IQ) — held nationwide.</li>
+        <li><strong>Weightage:</strong> Test 85%, Matric 7.5%, FSc 7.5%.</li>
+        <li><strong>Eligibility:</strong> 60% in FSc Pre-Engineering / A-Levels with Maths & Physics.</li>
+        <li><strong>Merit (recent):</strong> EE / CS close around <strong>72–80%</strong> aggregate.</li>
+        <li>SAT-I (1300+) and SAT-II are also accepted in some categories.</li>
+      </ul>`
+  },
+  {
+    keys: ["ecat", "uet test", "uet lahore", "engineering college"],
+    title: "ECAT — Engineering College Admission Test",
+    html: `
+      <ul>
+        <li><strong>Conducted by:</strong> UET Lahore — required for UET Lahore, Taxila, KSK and many Punjab engineering colleges.</li>
+        <li><strong>Sections:</strong> Maths 30, Physics 30, Chemistry/CS 30, English 10 (100 MCQs, 100 marks).</li>
+        <li><strong>Aggregate:</strong> Matric 17%, FSc 50%, ECAT 33%.</li>
+        <li><strong>Merit (recent UET Lahore):</strong> Electrical & CS close around <strong>83–87%</strong> aggregate.</li>
+      </ul>
+      <div class="note">NED (Karachi), Mehran and Sindh engineering universities use their own tests, not ECAT.</div>`
+  },
+  {
+    keys: ["lums", "lums sat", "lums admission", "lcat"],
+    title: "LUMS Admission",
+    html: `
+      <ul>
+        <li><strong>Tests accepted:</strong> SAT (1200+ recommended) <em>or</em> LUMS Common Admission Test (LCAT).</li>
+        <li><strong>Holistic review:</strong> academics, test, essays, extracurriculars and (for some programs) interview.</li>
+        <li><strong>Programs:</strong> SBASSE (CS, EE, BIO, Maths), MGSHSS, SDSB (BSc Accounting & Finance, Mgmt), Law.</li>
+        <li><strong>Financial aid:</strong> Need-blind for Pakistani students — strong scholarships available.</li>
+      </ul>`
+  },
+  {
+    keys: ["cust", "capital university", "cust admission", "cust cyber"],
+    title: "CUST — Capital University of Science & Technology",
+    html: `
+      <ul>
+        <li><strong>Test:</strong> CUST Admission Test or NTS-NAT (IE / IM / ICS depending on program).</li>
+        <li><strong>Weightage:</strong> Test 50%, FSc 40%, Matric 10%.</li>
+        <li><strong>Eligibility for BS Cyber Security:</strong> 50%+ in FSc Pre-Eng / ICS / A-Levels with Maths.</li>
+        <li><strong>Fee (approx):</strong> PKR 110k–135k per semester for BS programs.</li>
+      </ul>`
+  },
+  {
+    keys: ["comsats", "comsats admission", "comsats test", "nts comsats"],
+    title: "COMSATS Admission",
+    html: `
+      <ul>
+        <li><strong>Test:</strong> NTS-NAT (IE for engineering, IM for management, ICS for CS).</li>
+        <li><strong>Weightage:</strong> Test 50%, FSc 40%, Matric 10%.</li>
+        <li><strong>Eligibility:</strong> 50%+ in FSc / A-Levels (relevant subjects).</li>
+        <li><strong>Top campuses:</strong> Islamabad, Lahore, Abbottabad, Wah, Attock.</li>
+      </ul>`
+  },
+  {
+    keys: ["cyber security", "cybersecurity", "best cyber", "cyber security score"],
+    title: "BS Cyber Security in Pakistan",
+    html: `
+      <p>Top universities for Cyber Security:</p>
+      <ul>
+        <li><strong>NUST (MCS):</strong> Aggregate ~80%+ via NET.</li>
+        <li><strong>FAST-NUCES:</strong> ~78–82% via FAST test.</li>
+        <li><strong>Air University, IST, CUST, Bahria, COMSATS, UMT</strong> also offer it.</li>
+        <li><strong>Eligibility:</strong> FSc Pre-Eng / ICS / A-Levels with Maths, usually 50–60% minimum.</li>
+        <li><strong>Useful pre-skills:</strong> Linux, Python, networking basics, C/C++.</li>
+      </ul>`
+  },
+  {
+    keys: ["nust net", "net test", "nust entry test", "net pattern"],
+    title: "NUST Entry Test (NET)",
+    html: `
+      <ul>
+        <li><strong>Pattern (Engineering/CS):</strong> Maths 80, Physics 30, Chemistry/CS 15, English 15, Intelligence 10 — total <strong>200 marks</strong>.</li>
+        <li><strong>Held:</strong> 3 times a year (NET-1, NET-2, NET-3) — best score is used.</li>
+        <li><strong>Negative marking:</strong> No negative marking.</li>
+        <li><strong>Good score:</strong> 150+ for competitive programs, 170+ for top CS/EE.</li>
+      </ul>`
+  },
+  {
+    keys: ["scholarship", "scholarships", "ehsaas", "hec scholarship", "need based"],
+    title: "Scholarships in Pakistan",
+    html: `
+      <ul>
+        <li><strong>Ehsaas Undergraduate Scholarship (HEC):</strong> 100% tuition + stipend for need-based students at public universities.</li>
+        <li><strong>NUST, LUMS, FAST, GIKI:</strong> Need-based & merit-based aid (apply with admission).</li>
+        <li><strong>PEEF / Punjab Educational Endowment Fund:</strong> For Punjab domiciled students.</li>
+        <li><strong>Provincial scholarships:</strong> KPK, Sindh, Balochistan all run dedicated programs.</li>
+      </ul>
+      <div class="note">Most scholarships need separate applications with admission documents — start early.</div>`
+  },
+  {
+    keys: ["eligibility", "minimum marks", "minimum percentage"],
+    title: "General Eligibility for BS Programs",
+    html: `
+      <ul>
+        <li><strong>Engineering / CS:</strong> 60% in FSc Pre-Engineering or ICS (with Maths) or equivalent A-Levels.</li>
+        <li><strong>Medicine (MBBS/BDS):</strong> 60% (now 65% in many provinces) in FSc Pre-Medical + MDCAT pass.</li>
+        <li><strong>Business (BBA):</strong> 50% in FSc / ICom / A-Levels (any group).</li>
+        <li><strong>Most universities require</strong> a passing entry-test score on top of FSc marks.</li>
+      </ul>`
+  }
+];
+
+/* ========= Matching ========= */
+function findAnswer(query) {
+  const q = query.toLowerCase().trim();
+  let best = null, bestScore = 0;
+  for (const item of KB) {
+    let score = 0;
+    for (const key of item.keys) {
+      if (q.includes(key)) score += key.length;        // exact phrase
+      else {
+        // word overlap
+        const words = key.split(' ');
+        for (const w of words) if (w.length > 2 && q.includes(w)) score += 1;
+      }
+    }
+    if (score > bestScore) { bestScore = score; best = item; }
+  }
+  if (best && bestScore >= 3) {
+    return `<h3>${best.title}</h3>${best.html}`;
+  }
+  return `I don't have a curated answer for that yet. Try asking about:
+  <ul>
+    <li>NUST / FAST / GIKI / LUMS / COMSATS / CUST admission</li>
+    <li>Entry tests: NET, ECAT, MDCAT, NTS-NAT</li>
+    <li>IBCC equivalence for O/A-Levels</li>
+    <li>Cyber Security, CS, MBBS, Engineering programs</li>
+    <li>Scholarships in Pakistan</li>
+  </ul>`;
+}
+
+/* ========= Chat UI ========= */
+const chatWindow = document.getElementById('chatWindow');
+const input = document.getElementById('userInput');
+const sendBtn = document.getElementById('sendBtn');
+const micBtn = document.getElementById('micBtn');
+
+function addMessage(text, who, isHTML=false) {
+  const wrap = document.createElement('div');
+  wrap.className = 'msg ' + who;
+  const bubble = document.createElement('div');
+  bubble.className = 'bubble';
+  if (isHTML) bubble.innerHTML = text; else bubble.textContent = text;
+  wrap.appendChild(bubble);
+  chatWindow.appendChild(wrap);
+  chatWindow.scrollTop = chatWindow.scrollHeight;
+  return wrap;
+}
+
+function showTyping() {
+  const wrap = document.createElement('div');
+  wrap.className = 'msg bot';
+  wrap.id = 'typingMsg';
+  wrap.innerHTML = `<div class="bubble"><span class="typing"><span></span><span></span><span></span></span></div>`;
+  chatWindow.appendChild(wrap);
+  chatWindow.scrollTop = chatWindow.scrollHeight;
+}
+function hideTyping() {
+  const t = document.getElementById('typingMsg');
+  if (t) t.remove();
+}
+
+function ask(q) {
+  if (!q.trim()) return;
+  addMessage(q, 'user');
+  input.value = '';
+  showTyping();
+  setTimeout(() => {
+    hideTyping();
+    addMessage(findAnswer(q), 'bot', true);
+  }, 600);
+}
+
+sendBtn.addEventListener('click', () => ask(input.value));
+input.addEventListener('keydown', e => { if (e.key === 'Enter') ask(input.value); });
+
+document.querySelectorAll('#suggestions button').forEach(btn => {
+  btn.addEventListener('click', () => ask(btn.textContent));
+});
+
+/* Mic */
+micBtn.addEventListener('click', () => {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { alert('Voice input not supported in this browser.'); return; }
+  const rec = new SR();
+  rec.lang = 'en-US';
+  rec.onresult = e => { input.value = e.results[0][0].transcript; ask(input.value); };
+  rec.start();
+});
+</script>
+</body>
+</html>

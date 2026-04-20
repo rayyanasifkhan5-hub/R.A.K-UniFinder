@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UCP Lahore - University of Central Punjab</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+<header>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span class="logo-text">R.A.K UniFinder</span>
+    </a>
+
+    <nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="about-menu">
+                <a href="#">About</a>
+                <div class="about-dropdown">
+                    This website helps students explore universities, compare programs,
+                    and understand admissions easily.
+                </div>
+            </li>
+            <li><a href="ai-advisor.html">AI Advisor</a></li>
+            <li><a href="favorites.html">❤️ Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="nav-space"></div>
+
+<div class="details-container">
+
+    <h1>University of Central Punjab (UCP), Lahore</h1>
+
+    <button class="fav-btn"
+        data-name="UCP Lahore"
+        onclick="toggleFavorite(this)">
+        🤍 Save to Favorites
+    </button>
+
+    <!-- ================= OVERVIEW ================= -->
+    <div class="detail-box">
+        <h3>📍 Location</h3>
+        <p>Johar Town, Lahore, Punjab, Pakistan</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>📚 About University</h3>
+        <p>
+            University of Central Punjab (UCP) is a private sector university in Lahore,
+            known for business, computing, engineering, media, law, and social sciences.
+            It uses a credit-hour system and offers flexible degree completion based on course load.
+        </p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🏫 Type</h3>
+        <p>Private University (Chartered, HEC Recognized)</p>
+    </div>
+
+    <div class="detail-box">
+        <h3>🎓 Admission Requirements</h3>
+        <p>
+            ✔ Minimum 50% marks in Intermediate / A-Levels equivalent<br>
+            ✔ Entry test required (UCP test or NAT/other accepted tests)<br>
+            ✔ Some programs require interview
+        </p>
+    </div>
+
+    <!-- ================= COMPUTING ================= -->
+    <div class="detail-box">
+        <h3>💻 Computer Science & IT Fields</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Computer Science</td><td>180,000 – 230,000 PKR</td></tr>
+            <tr><td>BS Software Engineering</td><td>180,000 – 240,000 PKR</td></tr>
+            <tr><td>BS Information Technology</td><td>160,000 – 200,000 PKR</td></tr>
+            <tr><td>BS Artificial Intelligence</td><td>190,000 – 240,000 PKR</td></tr>
+            <tr><td>BS Data Science</td><td>190,000 – 240,000 PKR</td></tr>
+            <tr><td>BS Cyber Security</td><td>170,000 – 220,000 PKR</td></tr>
+            <tr><td>BS Software Systems</td><td>160,000 – 200,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= BUSINESS ================= -->
+    <div class="detail-box">
+        <h3>💼 Business & Management</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BBA</td><td>180,000 – 230,000 PKR</td></tr>
+            <tr><td>BS Accounting & Finance</td><td>170,000 – 220,000 PKR</td></tr>
+            <tr><td>BS Economics</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>BS Business Analytics</td><td>180,000 – 230,000 PKR</td></tr>
+            <tr><td>BS FinTech</td><td>180,000 – 230,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= ENGINEERING ================= -->
+    <div class="detail-box">
+        <h3>⚙️ Engineering Fields</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>Electrical Engineering</td><td>200,000 – 260,000 PKR</td></tr>
+            <tr><td>Mechanical Engineering</td><td>210,000 – 270,000 PKR</td></tr>
+            <tr><td>Civil Engineering</td><td>210,000 – 270,000 PKR</td></tr>
+            <tr><td>Computer Engineering</td><td>180,000 – 230,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= MEDIA ================= -->
+    <div class="detail-box">
+        <h3>🎬 Media & Communication</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Media & Communication Studies</td><td>160,000 – 210,000 PKR</td></tr>
+            <tr><td>BS Film & TV Production</td><td>160,000 – 210,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= LAW ================= -->
+    <div class="detail-box">
+        <h3>⚖️ Law</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>LLB</td><td>220,000 – 280,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= SOCIAL SCIENCES ================= -->
+    <div class="detail-box">
+        <h3>🌍 Social Sciences</h3>
+        <table class="entrytest-table">
+            <tr>
+                <th>Program</th>
+                <th>Per Semester Fee</th>
+            </tr>
+
+            <tr><td>BS Psychology</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>BS English</td><td>130,000 – 170,000 PKR</td></tr>
+            <tr><td>BS International Relations</td><td>150,000 – 190,000 PKR</td></tr>
+            <tr><td>BS Education</td><td>130,000 – 170,000 PKR</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= HOSTEL ================= -->
+    <div class="detail-box">
+        <h3>🏠 Hostel</h3>
+        <p>
+            UCP offers separate hostel facilities for boys and girls with limited seats.
+        </p>
+
+        <p style="color:#00ffcc; font-weight:bold;">
+            Hostel Fee: 20,000 – 35,000 PKR per month
+        </p>
+
+        <p>
+            Includes furnished rooms, mess system, WiFi, security, and laundry services.
+        </p>
+    </div>
+
+    <!-- ================= SCHOLARSHIPS ================= -->
+    <div class="detail-box">
+        <h3>🎓 Scholarships</h3>
+
+        <table class="entrytest-table">
+            <tr>
+                <th>Type</th>
+                <th>Benefit</th>
+            </tr>
+
+            <tr><td>Merit Scholarship</td><td>10% – 100% fee discount</td></tr>
+            <tr><td>Need-Based Aid</td><td>Partial or full support</td></tr>
+            <tr><td>Punjab College Scholarship</td><td>Special discount for PGC students</td></tr>
+            <tr><td>Sibling Discount</td><td>Fee reduction for family students</td></tr>
+        </table>
+    </div>
+
+    <!-- ================= SUMMARY ================= -->
+    <div class="detail-box">
+        <h3>📌 Summary</h3>
+        <p>
+            UCP is a private university offering a wide range of programs in CS, engineering,
+            business, law, media, and social sciences. It is best for students looking for flexible
+            admissions and modern education with multiple degree options.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
