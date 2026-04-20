@@ -79,32 +79,32 @@ function filterUniversities(percentage) {
                 <div class="card-container">
 
                     <div class="card" onclick="window.location.href='nust.html'">
-                        <img src="images/nust.jpg">
+                        <img src="nust.jpg">
                         <span>NUST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='ist.html'">
-                        <img src="images/ist.png">
+                        <img src="ist.png">
                         <span>IST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='pieas.html'">
-                        <img src="images/pieas.jpg">
+                        <img src="pieas.jpg">
                         <span>PIEAS</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='qau.html'">
-                        <img src="images/qau.jpg">
+                        <img src="qau.jpg">
                         <span>Quaid-e-Azam University</span>
                     </div>
 
@@ -119,47 +119,47 @@ function filterUniversities(percentage) {
                 <div class="card-container">
 
                     <div class="card" onclick="window.location.href='nust.html'">
-                        <img src="images/nust.jpg">
+                        <img src="nust.jpg">
                         <span>NUST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='air.html'">
-                        <img src="images/air.png">
+                        <img src="air.png">
                         <span>Air University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='cust.html'">
-                        <img src="images/cust.jpg">
+                        <img src="cust.jpg">
                         <span>CUST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='bahria.html'">
-                        <img src="images/bahria.jpg">
+                        <img src="bahria.jpg">
                         <span>Bahria University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST (Business/Engineering)</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='szabist.html'">
-                        <img src="images/szabist.png">
+                        <img src="szabist.png">
                         <span>SZABIST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='ist.html'">
-                        <img src="images/ist.png">
+                        <img src="ist.png">
                         <span>IST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='nutech.html'">
-                        <img src="images/nutech.png">
+                        <img src="nutech.png">
                         <span>NUTECH</span>
                     </div>
 
@@ -174,47 +174,47 @@ function filterUniversities(percentage) {
                 <div class="card-container">
 
                     <div class="card" onclick="window.location.href='air.html'">
-                        <img src="images/air.png">
+                        <img src="air.png">
                         <span>Air University(Accounting & Finance)</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='cust.html'">
-                        <img src="images/cust.jpg">
+                        <img src="cust.jpg">
                         <span>CUST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='bahria.html'">
-                        <img src="images/bahria.jpg">
+                        <img src="bahria.jpg">
                         <span>Bahria University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST (Business)</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='szabist.html'">
-                        <img src="images/szabist.png">
+                        <img src="szabist.png">
                         <span>SZABIST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='numl.html'">
-                        <img src="images/numl.jpg">
+                        <img src="numl.jpg">
                         <span>NUML</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='iiui.html'">
-                        <img src="images/iiui.png">
+                        <img src="iiui.png">
                         <span>IIUI</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='riphah.html'">
-                        <img src="images/riphah.jpg">
+                        <img src="riphah.jpg">
                         <span>Riphah University</span>
                     </div>
 
@@ -228,52 +228,52 @@ function filterUniversities(percentage) {
                 <div class="card-container">
 
                     <div class="card" onclick="window.location.href='air.html'">
-                        <img src="images/air.png">
+                        <img src="air.png">
                         <span>Air University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='szabist.html'">
-                        <img src="images/szabist.png">
+                        <img src="szabist.png">
                         <span>SZABIST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='cust.html'">
-                        <img src="images/cust.jpg">
+                        <img src="cust.jpg">
                         <span>CUST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='riphah.html'">
-                        <img src="images/riphah.jpg">
+                        <img src="riphah.jpg">
                         <span>Riphah University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='bahria.html'">
-                        <img src="images/bahria.jpg">
+                        <img src="bahria.jpg">
                         <span>Bahria University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='iiui.html'">
-                        <img src="images/iiui.png">
+                        <img src="iiui.png">
                         <span>IIUI</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='iqrah.html'">
-                        <img src="images/iqrah.jpg">
+                        <img src="iqrah.jpg">
                         <span>Iqra University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='my.html'">
-                        <img src="images/my.jpg">
+                        <img src="my.jpg">
                         <span>MY University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='sarhad.html'">
-                        <img src="images/sarhad.png">
+                        <img src="sarhad.png">
                         <span>Sarhad University</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='nutech.html'">
-                        <img src="images/numl.jpg">
+                        <img src="numl.jpg">
                         <span>NUML</span>
                     </div>
 
@@ -289,27 +289,27 @@ function filterUniversities(percentage) {
 
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='lums.html'">
-                            <img src="images/lums.png">
+                            <img src="lums.png">
                             <span>LUMS</span>
                     </div>
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                     <div class="card" onclick="window.location.href='uop.html'">
-                        <img src="images/uop.png">
+                        <img src="uop.png">
                         <span>University of Punjab</span>
                     </div>
                     <div class="card" onclick="window.location.href='uet.html'">
-                        <img src="images/uet.png">
+                        <img src="uet.png">
                         <span>University of Engineering & Technology(Lahore)</span>
                     </div>
                     <div class="card" onclick="window.location.href='universityoflahore.html'">
-                        <img src="images/uol.png">
+                        <img src="uol.png">
                         <span>University of Lahore</span>
                     </div>
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
                 `;
@@ -320,32 +320,32 @@ function filterUniversities(percentage) {
                     <h2>Good Universities (70%+)</h2>
                     <div class="card-container">
                      <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                     <div class="card" onclick="window.location.href='umt.html'">
-                        <img src="images/umt.png">
+                        <img src="umt.png">
                         <span>UMT</span>
                     </div>
                     <div class="card" onclick="window.location.href='gcu.html'">
-                        <img src="images/gcu.jpg">
+                        <img src="gcu.jpg">
                         <span>Government College University(GCU)</span>
                     </div>
                     
                     <div class="card" onclick="window.location.href='bnu.html'">
-                        <img src="images/bnu.jpg">
+                        <img src="bnu.jpg">
                         <span>Beaconhouse National University(BNU)</span>
                     </div>
                     <div class="card" onclick="window.location.href='uocp.html'">
-                        <img src="images/uop.jpg">
+                        <img src="uop.jpg">
                         <span>University of Central Punjab</span>
                     </div>
                      <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
                     <div class="card" onclick="window.location.href='uoe.html'">
-                        <img src="images/uoe.png">
+                        <img src="uoe.png">
                         <span>University of Education</span>
                     </div>
                 `;
@@ -356,28 +356,28 @@ function filterUniversities(percentage) {
                     <h2>Good Universities (60%+)</h2>
                     <div class="card-container">
                     <div class="card" onclick="window.location.href='umt.html'">
-                        <img src="images/umt.png">
+                        <img src="umt.png">
                         <span>UMT</span>
                     </div>
                     <div class="card" onclick="window.location.href='minhaj.html'">
-                        <img src="images/min.jpg">
+                        <img src="min.jpg">
                         <span>Minhaj University</span>
                     </div>
                     <div class="card" onclick="window.location.href='uocp.html'">
-                        <img src="images/uop.jpg">
+                        <img src="uop.jpg">
                         <span>University of Central Punjab</span>
                     </div>
                     <div class="card" onclick="window.location.href='bnu.html'">
-                        <img src="images/bnu.jpg">
+                        <img src="bnu.jpg">
                         <span>Beaconhouse National University(BNU)</span>
                     </div>
                     
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
                     <div class="card" onclick="window.location.href='uoe.html'">
-                        <img src="images/uoe.png">
+                        <img src="uoe.png">
                         <span>University of Education</span>
                     </div>
                 `;
@@ -388,27 +388,27 @@ function filterUniversities(percentage) {
                     <h2>More Universities (50%+)</h2>
                     <div class="card-container">
                     <div class="card" onclick="window.location.href='minhaj.html'">
-                        <img src="images/min.jpg">
+                        <img src="min.jpg">
                         <span>Minhaj University</span>
                     </div>
                      <div class="card" onclick="window.location.href='umt.html'">
-                        <img src="images/umt.png">
+                        <img src="umt.png">
                         <span>UMT</span>
                     </div>
                     <div class="card" onclick="window.location.href='bnu.html'">
-                        <img src="images/bnu.jpg">
+                        <img src="bnu.jpg">
                         <span>Beaconhouse National University(BNU)</span>
                     </div>
                     <div class="card" onclick="window.location.href='llu.html'">
-                        <img src="images/llu.jpg">
+                        <img src="llu.jpg">
                         <span>Lahore Leads University</span>
                     </div>
                     <div class="card" onclick="window.location.href='qarshi.html'">
-                        <img src="images/qarshi.jpg">
+                        <img src="qarshi.jpg">
                         <span>Qarshi University</span>
                     </div>
                     <div class="card" onclick=window.location.href='nur.html'>
-                        <img src="images/nur.png">
+                        <img src="nur.png">
                         <span>Nur International University</span>
                     </div>
                 `;
@@ -422,7 +422,7 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (80%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='ist.html'">
-                        <img src="images/ist.png">
+                        <img src="ist.png">
                         <span>IST</span>
                     </div>
                 `;
@@ -432,23 +432,23 @@ function filterUniversities(percentage) {
                 <h2>Other Universities (below 80%)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='foundation.html'">
-                        <img src="images/foundation.png">
+                        <img src="foundation.png">
                         <span>Foundation University</span>
                     </div>
                     <div class="card" onclick="window.location.href='uor.html'">
-                        <img src="images/uor.jpg">
+                        <img src="uor.jpg">
                         <span>University of Rawalpindi</span>
                     </div>
                     <div class="card" onclick="window.location.href='tmuc.html'">
-                        <img src="images/tmuc.jpg">
+                        <img src="tmuc.jpg">
                         <span>The Millennium Universal College(TMUC)</span>
                     </div>
                      <div class="card" onclick="window.location.href='rawalpindiwu.html'">
-                        <img src="images/rawalpindiwu.jpg">
+                        <img src="rawalpindiwu.jpg">
                         <span>Rawalpindi Women University</span>
                     </div>
                     <div class="card" onclick="window.location.href='virtual.html'">
-                        <img src="images/virtual.png">
+                        <img src="virtual.png">
                         <span>Virtual University of Pakistan</span>
                     </div>
                 `;
@@ -461,16 +461,16 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (80%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                     <div class="card" onclick="window.location.href='uniofpesh.html'">
-                        <img src="images/universityp.png">
+                        <img src="universityp.png">
                         <span>University of Peshawar</span>
                     </div>
                      
                     <div class="card" onclick="window.location.href='uet.html'">
-                        <img src="images/uet.png">
+                        <img src="uet.png">
                         <span>University of Engineering & Technology(Peshawar)</span>
                     </div>
                 `;
@@ -480,33 +480,33 @@ function filterUniversities(percentage) {
                 <h2>Other Universities (70%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='uet.html'">
-                        <img src="images/uet.png">
+                        <img src="uet.png">
                         <span>University of Engineering & Technology(Peshawar)</span>
                     </div>
 
                     <div class="card" onclick="window.location.href='iqrah.html'">
-                        <img src="images/iqrah.jpg">
+                        <img src="iqrah.jpg">
                         <span>Iqra University</span>
                     </div>
                     <div class="card" onclick="window.location.href='imsciences.html'">
-                        <img src="images/imsciences.png">
+                        <img src="imsciences.png">
                         <span>IM Sciences</span>
                     </div>
                     <div class="card" onclick="window.location.href='cityuni.html'">
-                        <img src="images/cityuni.png">
+                        <img src="cityuni.png">
                         <span>City University of Sciences and Technology(CUSIT)</span>
                     </div>
                     <div class="card" onclick="window.location.href='islamiauni.html'">
-                        <img src="images/islamiauni.jpg">
+                        <img src="islamiauni.jpg">
                         <span>Islamia College University</span>
                     </div>
                     <div class="card" onclick="window.location.href='sbbwu.html'">
-                        <img src="images/bhuttouni.jpg">
+                        <img src="bhuttouni.jpg">
                         <span>Shaheed Benazir Bhutto Women University</span>
                     </div>
                 `;
@@ -516,31 +516,31 @@ function filterUniversities(percentage) {
                 <h2>More Universities (60%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                     <div class="card" onclick="window.location.href='iqrah.html'">
-                        <img src="images/iqrah.jpg">
+                        <img src="iqrah.jpg">
                         <span>Iqra University</span>
                     </div>
                     <div class="card" onclick="window.location.href='imsciences.html'">
-                        <img src="images/imsciences.png">
+                        <img src="imsciences.png">
                         <span>IM Sciences</span>
                     </div>
                     <div class="card" onclick="window.location.href='cityuni.html'">
-                        <img src="images/cityuni.png">
+                        <img src="cityuni.png">
                         <span>City University of Sciences and Technology(CUSIT)</span>
                     </div>
                     <div class="card" onclick="window.location.href='islamiauni.html'">
-                        <img src="images/islamiauni.jpg">
+                        <img src="islamiauni.jpg">
                         <span>Islamia College University</span>
                     </div>
                     <div class="card" onclick="window.location.href='numl.html'">
-                        <img src="images/numl.jpg">
+                        <img src="numl.jpg">
                         <span>NUML</span>
                     </div>
                     <div class="card" onclick="window.location.href='cecos.html'">
-                        <img src="images/cecos.jpg">
+                        <img src="cecos.jpg">
                         <span>CECOS</span>
                     </div>
                 `;
@@ -550,39 +550,39 @@ function filterUniversities(percentage) {
                 <h2>More Options (50%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='islamiauni.html'">
-                        <img src="images/islamiauni.jpg">
+                        <img src="islamiauni.jpg">
                         <span>Islamia College University</span>
                     </div>
                     <div class="card" onclick="window.location.href='iqrah.html'">
-                        <img src="images/iqrah.jpg">
+                        <img src="iqrah.jpg">
                         <span>Iqra University</span>
                     </div>
                     <div class="card" onclick="window.location.href='sarhad.html'">
-                        <img src="images/sarhad.png">
+                        <img src="sarhad.png">
                         <span>Sarhad University</span>
                     </div>
                     <div class="card" onclick="window.location.href='cecos.html'">
-                        <img src="images/cecos.jpg">
+                        <img src="cecos.jpg">
                         <span>CECOS</span>
                     </div>
                     <div class="card" onclick="window.location.href='numl.html'">
-                        <img src="images/numl.jpg">
+                        <img src="numl.jpg">
                         <span>NUML</span>
                     </div>
                     <div class="card" onclick="window.location.href='imsciences.html'">
-                        <img src="images/imsciences.png">
+                        <img src="imsciences.png">
                         <span>IM Sciences</span>
                     </div>
                     <div class="card" onclick="window.location.href='cityuni.html'">
-                        <img src="images/cityuni.png">
+                        <img src="cityuni.png">
                         <span>City University of Sciences and Technology(CUSIT)</span>
                     </div>
                     <div class="card" onclick="window.location.href='brains.html'">
-                        <img src="images/brains.jpg">
+                        <img src="brains.jpg">
                         <span>Brains Institute Peshawar</span>
                     </div>
                     <div class="card" onclick="window.location.href='sbbwu.html'">
-                        <img src="images/bhuttouni.jpg">
+                        <img src="bhuttouni.jpg">
                         <span>Shaheed Benazir Bhutto Women University</span>
                     </div>
                 `;
@@ -595,7 +595,7 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (80%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='giki.html'">
-                        <img src="images/giki.png">
+                        <img src="giki.png">
                         <span>GIKI</span>
                     </div>
                 `;
@@ -605,15 +605,15 @@ function filterUniversities(percentage) {
                 <h2>Good Universities (70%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='giki.html'">
-                        <img src="images/giki.png">
+                        <img src="giki.png">
                         <span>GIKI</span>
                     </div>
                     <div class="card" onclick="window.location.href='uos.html'">
-                        <img src="images/swabiuni.jpg">
+                        <img src="swabiuni.jpg">
                         <span>University of Swabi</span>
                     </div>
                     <div class="card" onclick="window.location.href='wus.html'">
-                        <img src="images/womenswabiuni.jpg">
+                        <img src="womenswabiuni.jpg">
                         <span>Women University Swabi</span>
                     </div>
                 `;
@@ -623,15 +623,15 @@ function filterUniversities(percentage) {
                 <h2>More Options (60%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='giki.html'">
-                        <img src="images/giki.png">
+                        <img src="giki.png">
                         <span>GIKI</span>
                     </div>
                      <div class="card" onclick="window.location.href='uos.html'">
-                        <img src="images/swabiuni.jpg">
+                        <img src="swabiuni.jpg">
                         <span>University of Swabi</span>
                     </div>
                     <div class="card" onclick="window.location.href='wus.html'">
-                        <img src="images/womenswabiuni.jpg">
+                        <img src="womenswabiuni.jpg">
                         <span>Women University Swabi</span>
                     </div>
                 `;
@@ -641,11 +641,11 @@ function filterUniversities(percentage) {
                 <h2>Remaining Options (50%+)</h2>
                  <div class="card-container">
                       <div class="card" onclick="window.location.href='uos.html'">
-                        <img src="images/swabiuni.jpg">
+                        <img src="swabiuni.jpg">
                         <span>University of Swabi</span>
                     </div>
                     <div class="card" onclick="window.location.href='wus.html'">
-                        <img src="images/womenswabiuni.jpg">
+                        <img src="womenswabiuni.jpg">
                         <span>Women University Swabi</span>
                     </div>
                     
@@ -658,19 +658,19 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (80%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='ku.html'">
-                        <img src="images/ku.jpg">
+                        <img src="ku.jpg">
                         <span>University of Karachi</span>
                     </div>
                     <div class="card" onclick="window.location.href='ned.html'">
-                        <img src="images/ned.png">
+                        <img src="ned.png">
                         <span>NED</span>
                     </div>
                     <div class="card" onclick="window.location.href='iba.html'">
-                        <img src="images/iba.png">
+                        <img src="iba.png">
                         <span>IBA</span>
                     </div>
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                 `;
@@ -680,39 +680,39 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (70%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='ku.html'">
-                        <img src="images/ku.jpg">
+                        <img src="ku.jpg">
                         <span>University of Karachi</span>
                     </div>
                     <div class="card" onclick="window.location.href='ned.html'">
-                        <img src="images/ned.png">
+                        <img src="ned.png">
                         <span>NED</span>
                     </div>
                     <div class="card" onclick="window.location.href='iba.html'">
-                        <img src="images/iba.png">
+                        <img src="iba.png">
                         <span>IBA</span>
                     </div>
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                     <div class="card" onclick="window.location.href='maju.html'">
-                        <img src="images/maju.jpg">
+                        <img src="maju.jpg">
                         <span>Muhammad Ali Jinnah University</span>
                     </div>
                     <div class="card" onclick="window.location.href='agakhan.html'">
-                        <img src="images/agha.png">
+                        <img src="agha.png">
                         <span>Aga Khan University</span>
                     </div>
                     <div class="card" onclick="window.location.href='habib.html'">
-                        <img src="images/habib.jpg">
+                        <img src="habib.jpg">
                         <span>Habib University</span>
                     </div>
                     <div class="card" onclick="window.location.href='dhasuffa.html'">
-                        <img src="images/dhasuffa.png">
+                        <img src="dhasuffa.png">
                         <span>DHA Suffa University</span>
                     </div>
                    <div class="card" onclick="window.location.href='bahria.html'">
-                        <img src="images/bahria.jpg">
+                        <img src="bahria.jpg">
                         <span>Bahria University</span>
                     </div>
                 `;
@@ -723,55 +723,55 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (60%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="showDetails('ned')">
-                        <img src="images/ned.png">
+                        <img src="ned.png">
                         <span>NED</span>
                     </div>
                     <div class="card" onclick="window.location.href='fast.html'">
-                        <img src="images/fast.png">
+                        <img src="fast.png">
                         <span>FAST</span>
                     </div>
                     <div class="card" onclick="window.location.href='habib.html'">
-                        <img src="images/habib.jpg">
+                        <img src="habib.jpg">
                         <span>Habib University</span>
                     </div>
                     <div class="card" onclick="window.location.href='dhasuffa.html'">
-                        <img src="images/dhasuffa.png">
+                        <img src="dhasuffa.png">
                         <span>DHA Suffa University</span>
                     </div>
                     <div class="card" onclick="window.location.href='agakhan.html'">
-                        <img src="images/agha.png">
+                        <img src="agha.png">
                         <span>Aga Khan University</span>
                     </div>
                    <div class="card" onclick="window.location.href='bahria.html'">
-                        <img src="images/bahria.jpg">
+                        <img src="bahria.jpg">
                         <span>Bahria University</span>
                     </div>
                     <div class="card" onclick="window.location.href='iqrah.html'">
-                        <img src="images/iqrah.jpg">
+                        <img src="iqrah.jpg">
                         <span>Iqra University</span>
                     </div>
                     <div class="card" onclick="window.location.href='greenwhich.html'">
-                        <img src="images/greenwhich.png">
+                        <img src="greenwhich.png">
                         <span>University of Greenwhich</span>
                     </div>
                     <div class="card" onclick="window.location.href='preston.html'">
-                        <img src="images/preston.png">
+                        <img src="preston.png">
                         <span>Preston University</span>
                     </div>
                     <div class="card" onclick="window.location.href='ilma.html'">
-                        <img src="images/ilma.png">
+                        <img src="ilma.png">
                         <span>Ilma University</span>
                     </div>
                     <div class="card" onclick="window.location.href='indus.html'">
-                        <img src="images/indus.jpg">
+                        <img src="indus.jpg">
                         <span>Indus University Karachi</span>
                     </div>
                     <div class="card" onclick="window.location.href='kasbit.html'">
-                        <img src="images/kasbit.png">
+                        <img src="kasbit.png">
                         <span>KASB Institute of Technology</span>
                     </div>
                     <div class="card" onclick="window.location.href='maju.html'">
-                        <img src="images/maju.jpg">
+                        <img src="maju.jpg">
                         <span>Muhammad Ali Jinnah University</span>
                     </div>
                 `;
@@ -781,47 +781,47 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (50%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='maju.html'">
-                        <img src="images/maju.jpg">
+                        <img src="maju.jpg">
                         <span>Muhammad Ali Jinnah University</span>
                     </div>
                     <div class="card" onclick="window.location.href='habib.html'">
-                        <img src="images/habib.jpg">
+                        <img src="habib.jpg">
                         <span>Habib University</span>
                     </div>
                     <div class="card" onclick="window.location.href='dhasuffa.html'">
-                        <img src="images/dhasuffa.png">
+                        <img src="dhasuffa.png">
                         <span>DHA Suffa University</span>
                     </div>
                    <div class="card" onclick="window.location.href='bahria.html'">
-                        <img src="images/bahria.jpg">
+                        <img src="bahria.jpg">
                         <span>Bahria University</span>
                     </div>
                     <div class="card" onclick="window.location.href='iqrah.html'">
-                        <img src="images/iqrah.jpg">
+                        <img src="iqrah.jpg">
                         <span>Iqra University</span>
                     </div>
                     <div class="card" onclick="window.location.href='agakhan.html'">
-                        <img src="images/agha.png">
+                        <img src="agha.png">
                         <span>Aga Khan University</span>
                     </div>
                     <div class="card" onclick="window.location.href='greenwhich.html'">
-                        <img src="images/greenwhich.png">
+                        <img src="greenwhich.png">
                         <span>University of Greenwhich</span>
                     </div>
                     <div class="card" onclick="window.location.href='preston.html'">
-                        <img src="images/preston.png">
+                        <img src="preston.png">
                         <span>Preston University</span>
                     </div>
                     <div class="card" onclick="window.location.href='ilma.html'">
-                        <img src="images/ilma.png">
+                        <img src="ilma.png">
                         <span>Ilma University</span>
                     </div>
                     <div class="card" onclick="window.location.href='indus.html'">
-                        <img src="images/indus.jpg">
+                        <img src="indus.jpg">
                         <span>Indus University Karachi</span>
                     </div>
                     <div class="card" onclick="window.location.href='kasbit.html'">
-                        <img src="images/kasbit.png">
+                        <img src="kasbit.png">
                         <span>KASB Institute of Technology</span>
                     </div>
                 `;
@@ -833,11 +833,11 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (80%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='balochistanuni.html'">
-                        <img src="images/balochistanuni.jpg">
+                        <img src="balochistanuni.jpg">
                         <span>Balochistan University of Information Technology</span>
                     </div>
                     <div class="card" onclick="window.location.href='uniofbalo.html'">
-                        <img src="images/uniofbalo.png">
+                        <img src="uniofbalo.png">
                         <span>University of Balochistan</span>
                     </div>
                 `;
@@ -847,23 +847,23 @@ function filterUniversities(percentage) {
                 <h2>Other Universities (below 80%)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='virtual.html'">
-                        <img src="images/virtual.png">
+                        <img src="virtual.png">
                         <span>Virtual University of Pakistan</span>
                     </div>
                     <div class="card" onclick="window.location.href='sbk.html'">
-                        <img src="images/sbk.jpg">
+                        <img src="sbk.jpg">
                         <span>Sardar Bahadur Khan Women's University</span>
                     </div>
                     <div class="card" onclick="window.location.href='alhamd.html'">
-                        <img src="images/alhamd.jpg">
+                        <img src="alhamd.jpg">
                         <span>Alhamd Islamic University</span>
                     </div>
                     <div class="card" onclick="window.location.href='balochistanuni.html'">
-                        <img src="images/balochistanuni.jpg">
+                        <img src="balochistanuni.jpg">
                         <span>Balochistan University of Information Technology</span>
                     </div>
                     <div class="card" onclick="window.location.href='uniofbalo.html'">
-                        <img src="images/uniofbalo.png">
+                        <img src="uniofbalo.png">
                         <span>University of Balochistan</span>
                     </div>
                 `;
@@ -876,15 +876,15 @@ function filterUniversities(percentage) {
                 <h2>Top Universities (80%+)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
                     <div class="card" onclick="window.location.href='uet.html'">
-                        <img src="images/uet.png">
+                        <img src="uet.png">
                         <span>University of Engineering & Technology(Peshawar)</span>
                     </div>
                     <div class="card" onclick="window.location.href='aust.html'">
-                        <img src="images/abbottabaduni.jpg">
+                        <img src="abbottabaduni.jpg">
                         <span>AUST</span>
                     </div>
                 `;
@@ -894,15 +894,15 @@ function filterUniversities(percentage) {
                 <h2>Other Universities (below 80%)</h2>
                 <div class="card-container">
                     <div class="card" onclick="window.location.href='comsats.html'">
-                        <img src="images/comsats.jpg">
+                        <img src="comsats.jpg">
                         <span>COMSATS</span>
                     </div>
                     <div class="card" onclick="window.location.href='uet.html'">
-                        <img src="images/uet.png">
+                        <img src="uet.png">
                         <span>University of Engineering & Technology(Peshawar)</span>
                     </div>
                     <div class="card" onclick="window.location.href='aust.html'">
-                        <img src="images/abbottabaduni.jpg">
+                        <img src="abbottabaduni.jpg">
                         <span>AUST</span>
                     </div>
                 `;
